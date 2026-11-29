@@ -1,17 +1,18 @@
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://niyamah.com';
 
-// What an admin can change under Site Settings. These are the values until the first save.
+// What an admin sets under Contact & Links. The details themselves live in the database (the API's seed fills them),
+// so these empty values only stand in while a build runs without the API.
 export const DEFAULT_CONTACT = {
-  email: 'hello@niyamah.com',
-  phoneLocal: '01774029768',
-  phoneBdLabel: '+880 1774-029768',
-  phoneItLabel: '+39 344 489 9827',
-  whatsappNumber: '8801774029768',
-  facebook: 'https://www.facebook.com/meetwebnion',
-  instagram: 'https://www.instagram.com/meetwebnion/',
-  privacy: 'https://niyamah.com/p/privacy-policy',
+  email: '',
+  phoneLocal: '',
+  phoneBdLabel: '',
+  phoneItLabel: '',
+  whatsappNumber: '',
+  facebook: '',
+  instagram: '',
+  privacy: '/privacy-policy',
   // Registration numbers shown in the footer; empty hides them
-  tradeLicense: '20266916394000061',
+  tradeLicense: '',
   // Digital Business ID, set under Contact & Links once issued
   dbid: '',
 };
@@ -29,13 +30,13 @@ export const DEFAULT_IMAGES = {
 // Name, logos and colour, set under Brand in the admin panel. The logo for dark backgrounds is the white one.
 export const DEFAULT_BRAND = {
   siteName: 'Niyamah Tech Operations',
-  primaryColor: '#8224e3',
+  primaryColor: '#3cb371',
   logoOnDark: '/images/brand/logo-white.png',
   logoOnLight: '/images/brand/logo-dark.png',
-  favicon: null as string | null,
   // The picture shown when a page is shared on Facebook, WhatsApp or LinkedIn
-  shareImage: null as string | null,
-  defaultTheme: 'dark' as 'dark' | 'light',
+  shareImage: '/images/brand/share.png' as string | null,
+  favicon: '/images/brand/favicon.png' as string | null,
+  defaultTheme: 'light' as 'dark' | 'light',
 };
 
 export type BrandSettings = typeof DEFAULT_BRAND;

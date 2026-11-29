@@ -70,7 +70,6 @@ export const defaultNavigation = (en: Dictionary, bn: Dictionary, contact: Conta
     ],
     offices: [
       { name: both(en.footer.bangladesh, bn.footer.bangladesh), address: both(en.footer.bangladeshAddress, bn.footer.bangladeshAddress) },
-      { name: both(en.footer.italy, bn.footer.italy), address: both(en.footer.italyAddress, bn.footer.italyAddress) },
     ],
     offered: [...NEW_PAGES.map((page) => page.key), COMPANY_RESET],
   };
