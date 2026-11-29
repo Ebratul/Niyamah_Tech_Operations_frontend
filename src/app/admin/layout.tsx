@@ -6,7 +6,7 @@ import { BrandStyle } from '@/components/layout/BrandStyle';
 import { getBrandOrDefault } from '@/lib/siteSettings';
 
 export const metadata: Metadata = {
-  title: { default: 'Webnion Admin', template: '%s | Webnion Admin' },
+  title: { default: 'Niyamah Tech Operations Admin', template: '%s | Niyamah Tech Operations Admin' },
   robots: { index: false, follow: false },
 };
 

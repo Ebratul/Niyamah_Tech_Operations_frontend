@@ -15,7 +15,7 @@ export default async function SettingsPage() {
   const bn = getDictionary('bn').contactPage.form.budgets;
   const options = {
     whatsappButton: settings.options?.whatsappButton ?? true,
-    inquiryEmails: settings.options?.inquiryEmails ?? ['hello@webnion.com'],
+    inquiryEmails: settings.options?.inquiryEmails ?? ['hello@niyamah.com'],
     budgets: settings.options?.budgets ?? en.map((budget, index) => ({ en: budget, bn: bn[index] ?? budget })),
     takaPrices: { ...DEFAULT_TAKA_PRICES, ...settings.options?.takaPrices },
   };

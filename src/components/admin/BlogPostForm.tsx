@@ -589,7 +589,7 @@ export const BlogPostForm = ({ row }: { row?: Row }) => {
               </div>
               <div>
                 <label htmlFor="field-authorName" className={smallLabel}>Author</label>
-                <input id="field-authorName" value={values.authorName} maxLength={120} onChange={(event) => set('authorName', event.target.value)} placeholder="Webnion Team" className={inputClass} />
+                <input id="field-authorName" value={values.authorName} maxLength={120} onChange={(event) => set('authorName', event.target.value)} placeholder="Niyamah Tech Operations Team" className={inputClass} />
               </div>
               <CategoryField value={values.category} onChange={(next) => set('category', next)} />
               <div>

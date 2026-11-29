@@ -3,7 +3,7 @@ var nextConfig = {
   poweredByHeader: false,
   images: {
     remotePatterns: [
-      { protocol: "https", hostname: "webnion.com", pathname: "/public/uploads/**" },
+      { protocol: "https", hostname: "niyamah.com", pathname: "/public/uploads/**" },
       // Admin uploads, once Cloudinary keys are set on the API
       { protocol: "https", hostname: "res.cloudinary.com" },
       // Admin uploads while there are no Cloudinary keys

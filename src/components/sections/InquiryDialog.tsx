@@ -7,7 +7,7 @@ import type { Dictionary } from '@/i18n';
 import { InquiryForm } from './InquiryForm';
 import { RichText, plainText } from '../ui/RichText';
 
-const OPEN_EVENT = 'webnion:open-inquiry';
+const OPEN_EVENT = 'niyamah-tech-operations:open-inquiry';
 
 export const openInquiryDialog = () => window.dispatchEvent(new Event(OPEN_EVENT));
 

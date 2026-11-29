@@ -45,7 +45,7 @@
   --fg: #f6f6f9;
   --muted: #a3a3b2;
   --line: rgb(255 255 255 / 0.1);
-  /* The brand colour, the purple of the Webnion logo until an admin picks another under Brand. Accent is the same hue,
+  /* The brand colour, the purple of the Niyamah Tech Operations logo until an admin picks another under Brand. Accent is the same hue,
      lightened for dark backgrounds or darkened for light ones so it stays readable as text. The admin's colour arrives as
      these four values (lib/brandColors.ts); everything else, tints and glows included, is mixed from them. */
   --primary: #8224e3;

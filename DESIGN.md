@@ -1,6 +1,6 @@
-# Webnion Design System
+# Niyamah Tech Operations Design System
 
-The source of truth for how the Webnion website looks. Read this before changing or adding UI.
+The source of truth for how the Niyamah Tech Operations website looks. Read this before changing or adding UI.
 
 ## Direction
 

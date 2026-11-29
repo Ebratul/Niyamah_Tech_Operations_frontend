@@ -33,7 +33,7 @@ export const generateMetadata = async ({ params }: PageProps): Promise<Metadata>
     title: plainText(t.metaTitle),
     description: plainText(t.subtitle),
     alternates: await pageAlternates(locale, '/products'),
-    openGraph: { title: plainText(t.metaTitle), description: plainText(t.subtitle), url: `/${locale}/products`, siteName: 'Webnion', type: 'website' },
+    openGraph: { title: plainText(t.metaTitle), description: plainText(t.subtitle), url: `/${locale}/products`, siteName: 'Niyamah Tech Operations', type: 'website' },
   };
 };
 

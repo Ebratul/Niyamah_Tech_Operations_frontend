@@ -1,6 +1,6 @@
-# Webnion Frontend
+# Niyamah Tech Operations Frontend
 
-The marketing website and admin panel for **[Webnion](https://webnion.com)**, a web design and development agency
+The marketing website and admin panel for **[Niyamah Tech Operations](https://niyamah.com)**, a web design and development agency
 working from Dhaka and Rome. Built with Next.js, React, TypeScript and Tailwind CSS, in English and Bangla, with light
 and dark themes.
 
@@ -10,13 +10,13 @@ and dark themes.
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?logo=vercel)
 
-## The Webnion Platform
+## The Niyamah Tech Operations Platform
 
 | Repository | Role |
 | --- | --- |
-| **webnionfrontend** (this one) | Public website and admin panel, Next.js on Vercel |
-| [webnionbackend](https://github.com/webnion/webnionbackend) | REST API, Express + Prisma + MySQL |
-| [webnion_rag_agent](https://github.com/webnion/webnion_rag_agent) | AI service: chat assistant, blog writer, search index (FastAPI, LangGraph, Pinecone) |
+| **Niyamah_Tech_Operations_frontend** (this one) | Public website and admin panel, Next.js on Vercel |
+| [Niyamah_Tech_Operations_backend](https://github.com/Ebratul/Niyamah_Tech_Operations_backend) | REST API, Express + Prisma + MySQL |
+| [Niyamah_Tech_Operations_rag_agent](https://github.com/Ebratul/Niyamah_Tech_Operations_rag_agent) | AI service: chat assistant, blog writer, search index (FastAPI, LangGraph, Pinecone) |
 
 ```mermaid
 flowchart LR
@@ -68,7 +68,7 @@ flowchart LR
 
 ## Getting Started
 
-Requires Node.js 22 or newer and the [backend](https://github.com/webnion/webnionbackend) running locally.
+Requires Node.js 22 or newer and the [backend](https://github.com/Ebratul/Niyamah_Tech_Operations_backend) running locally.
 
 ```bash
 npm install
@@ -129,7 +129,7 @@ DESIGN.md              Design system: colours, type, spacing, motion and compone
 ## Deployment
 
 **Hostinger VPS**: the whole platform (website, API, AI service and MySQL) runs on one server with Nginx, PM2 and HTTPS.
-Follow [the backend's deploy guide](https://github.com/webnion/webnionbackend/tree/main/deploy/hostinger). The website runs
+Follow [the backend's deploy guide](https://github.com/Ebratul/Niyamah_Tech_Operations_backend/tree/main/deploy/hostinger). The website runs
 with `next start` on `127.0.0.1:3000`, and its settings live in `.env.production.local`.
 
 **Vercel**:
@@ -150,4 +150,4 @@ build, and its `CORS_ORIGINS` must include this site's address. Changing a `NEXT
 
 ## License
 
-Proprietary. © Webnion. All rights reserved.
+Proprietary. © Niyamah Tech Operations. All rights reserved.

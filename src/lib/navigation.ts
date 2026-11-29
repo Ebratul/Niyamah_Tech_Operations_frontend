@@ -36,7 +36,7 @@ const both = (en: string, bn: string): LocalizedValue => ({ en, bn });
 
 // The Company column until it is edited: the brand, the blog, the team and the privacy policy
 export const defaultCompanyLinks = (en: Dictionary, bn: Dictionary, contact: ContactSettings): NavLink[] => [
-  { label: both('Webnion', 'Webnion'), href: '/' },
+  { label: both('Niyamah Tech Operations', 'Niyamah Tech Operations'), href: '/' },
   { label: both(en.blog.crumb, bn.blog.crumb), href: '/insights' },
   { label: both(en.nav.team, bn.nav.team), href: '/team' },
   { label: both(en.footer.privacy, bn.footer.privacy), href: contact.privacy },

@@ -1,15 +1,15 @@
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://webnion.com';
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://niyamah.com';
 
 // What an admin can change under Site Settings. These are the values until the first save.
 export const DEFAULT_CONTACT = {
-  email: 'hello@webnion.com',
+  email: 'hello@niyamah.com',
   phoneLocal: '01774029768',
   phoneBdLabel: '+880 1774-029768',
   phoneItLabel: '+39 344 489 9827',
   whatsappNumber: '8801774029768',
   facebook: 'https://www.facebook.com/meetwebnion',
   instagram: 'https://www.instagram.com/meetwebnion/',
-  privacy: 'https://webnion.com/p/privacy-policy',
+  privacy: 'https://niyamah.com/p/privacy-policy',
   // Registration numbers shown in the footer; empty hides them
   tradeLicense: '20266916394000061',
   // Digital Business ID, set under Contact & Links once issued
@@ -28,7 +28,7 @@ export const DEFAULT_IMAGES = {
 
 // Name, logos and colour, set under Brand in the admin panel. The logo for dark backgrounds is the white one.
 export const DEFAULT_BRAND = {
-  siteName: 'Webnion',
+  siteName: 'Niyamah Tech Operations',
   primaryColor: '#8224e3',
   logoOnDark: '/images/brand/logo-white.png',
   logoOnLight: '/images/brand/logo-dark.png',

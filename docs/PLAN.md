@@ -1,14 +1,14 @@
-# Webnion Website: Project Plan
+# Niyamah Tech Operations Website: Project Plan
 
-Rebuild of the webnion.com homepage as a Next.js frontend and a TypeScript/Express API on MySQL.
+Rebuild of the niyamah.com homepage as a Next.js frontend and a TypeScript/Express API on MySQL.
 Bilingual (English / বাংলা), light and dark themes, following the 13-section Updated Homepage Flow.
 
 ## 1. Repositories
 
 | Folder | Repo | Stack |
 | --- | --- | --- |
-| `webnion_frontend/` | github.com/Ebratul/webnion_frontend | Next.js 16 App Router, React 19, TypeScript, Tailwind CSS 4 |
-| `webnion_backend/` | github.com/Ebratul/webnion_backend | Express 5, TypeScript, Prisma 7, MySQL 8, Zod |
+| `Niyamah_Tech_Operations_frontend/` | github.com/Ebratul/Niyamah_Tech_Operations_frontend | Next.js 16 App Router, React 19, TypeScript, Tailwind CSS 4 |
+| `Niyamah_Tech_Operations_backend/` | github.com/Ebratul/Niyamah_Tech_Operations_backend | Express 5, TypeScript, Prisma 7, MySQL 8, Zod |
 
 **Git rule:** commits are authored by `Ebratul <ebratulshaharier@gmail.com>` with no `Co-Authored-By` trailer
 and no generated-by footer, so Claude never appears as a GitHub contributor.
@@ -17,7 +17,7 @@ and no generated-by footer, so Claude never appears as a GitHub contributor.
 
 | Token | Value | Source |
 | --- | --- | --- |
-| Brand purple | `#8224E3` | the Webnion logo, for all buttons and accents (see `DESIGN.md`) |
+| Brand purple | `#8224E3` | the Niyamah Tech Operations logo, for all buttons and accents (see `DESIGN.md`) |
 | Black canvas | `#010101` | sampled from the live hero |
 | Planet rim blue | `#0E59AF` to `#3B82F6` | sampled from the live hero |
 | WhatsApp green | `#25D366` | live floating button only |
@@ -80,7 +80,7 @@ HTML-escaped email template, no default admin password.
 
 ## 6. Execution steps
 
-1. Clone repos, extract references, collect real content from webnion.com. **Done**
+1. Clone repos, extract references, collect real content from niyamah.com. **Done**
 2. Write this plan and `CLAUDE.md` files. **Done**
 3. Backend: scaffold, Docker MySQL, Prisma schema, migration, seed. **Done** (moved from PostgreSQL to MySQL on 2026-11-11)
 4. Backend: middleware, utilities, all modules, tests. **Done**
@@ -93,7 +93,7 @@ HTML-escaped email template, no default admin password.
 
 ## 7. Content decisions needing owner confirmation
 
-All content comes from webnion.com or the supplied references. Where those disagree:
+All content comes from niyamah.com or the supplied references. Where those disagree:
 
 | Item | Conflict | Used for now |
 | --- | --- | --- |
@@ -104,7 +104,7 @@ All content comes from webnion.com or the supplied references. Where those disag
 
 ## 8. Website pages
 
-Added after the homepage, matching the live webnion.com pages in Webnion's fonts and both themes.
+Added after the homepage, matching the live niyamah.com pages in Niyamah Tech Operations's fonts and both themes.
 
 | Path | Content |
 | --- | --- |
@@ -126,9 +126,9 @@ are set in the backend's Vercel environment. Until then uploads return a clear e
 
 | Part | Where | Address |
 | --- | --- | --- |
-| Website | Vercel project `webnion-frontend`, region `sin1` | https://webnion-frontend-jade.vercel.app |
-| API | Vercel project `webnion-backend`, region `sin1` | https://webnion-backend.vercel.app |
+| Website | Vercel project `niyamah-tech-operations-frontend`, region `sin1` | https://niyamah-tech-operations-frontend.vercel.app |
+| API | Vercel project `niyamah-tech-operations-backend`, region `sin1` | https://niyamah-tech-operations-backend.vercel.app |
 | Database | Aiven MySQL 8.4, Singapore (free plan) | `DATABASE_URL` and `DATABASE_CA_CERT` in Vercel; migrations run from a machine with the same values |
-| Review videos | Vercel Blob store `webnion-media` | Saved in `testimonials.videoUrl` |
+| Review videos | Vercel Blob store `niyamah-tech-operations-media` | Saved in `testimonials.videoUrl` |
 
-The `webnion.com` domain still points to the old site. `webnion-frontend` is connected to GitHub, so a push to it deploys the site.
+The `niyamah.com` domain still points to the old site. `niyamah-tech-operations-frontend` is connected to GitHub, so a push to it deploys the site.

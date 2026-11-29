@@ -24,7 +24,7 @@ export const generateMetadata = async ({ params }: PageProps): Promise<Metadata>
   const project = await getProject(slug, locale);
   if (!project) return {};
 
-  const title = `${project.name} | Webnion`;
+  const title = `${project.name} | Niyamah Tech Operations`;
   const description = project.content.find((block) => block.type === 'paragraph')?.text ?? project.category;
   const path = `/project/${slug}`;
 
@@ -32,7 +32,7 @@ export const generateMetadata = async ({ params }: PageProps): Promise<Metadata>
     title: plainText(title),
     description: plainText(description),
     alternates: await pageAlternates(locale, path),
-    openGraph: { title: plainText(title), description: plainText(description), url: `/${locale}${path}`, siteName: 'Webnion', type: 'article', images: [project.image] },
+    openGraph: { title: plainText(title), description: plainText(description), url: `/${locale}${path}`, siteName: 'Niyamah Tech Operations', type: 'article', images: [project.image] },
   };
 };
 

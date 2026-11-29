@@ -23,7 +23,7 @@ export const generateMetadata = async ({ params }: PageProps): Promise<Metadata>
   const study = await getCaseStudy(slug, locale);
   if (!study) return {};
 
-  const title = `${study.title} | Webnion`;
+  const title = `${study.title} | Niyamah Tech Operations`;
   const description = study.content.find((block) => block.type === 'paragraph')?.text ?? study.category;
   const path = `/case-studies/${slug}`;
 
@@ -31,7 +31,7 @@ export const generateMetadata = async ({ params }: PageProps): Promise<Metadata>
     title: plainText(title),
     description: plainText(description),
     alternates: await pageAlternates(locale, path),
-    openGraph: { title: plainText(title), description: plainText(description), url: `/${locale}${path}`, siteName: 'Webnion', type: 'article', images: [study.image] },
+    openGraph: { title: plainText(title), description: plainText(description), url: `/${locale}${path}`, siteName: 'Niyamah Tech Operations', type: 'article', images: [study.image] },
   };
 };
 

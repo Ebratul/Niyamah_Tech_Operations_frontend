@@ -69,7 +69,7 @@ const Message = ({ result }: { result: Result }) =>
     </p>
   );
 
-// "Webnion <hello@webnion.com>" from .env becomes a name and an address
+// "Niyamah Tech Operations <hello@niyamah.com>" from .env becomes a name and an address
 const splitFrom = (from = '') => {
   const match = from.match(/^\s*"?([^"<]*?)"?\s*<([^>]+)>\s*$/);
   return match ? { name: match[1]!.trim(), email: match[2]!.trim() } : { name: '', email: from.trim() };
@@ -216,10 +216,10 @@ const EmailCard = ({ data, adminEmail, onSaved }: { data: IntegrationsData; admi
 
         <div className="grid gap-5 sm:grid-cols-2">
           <Field id={`${id}-from-name`} label="Sender name" hint="Shown as who the email is from.">
-            <input id={`${id}-from-name`} value={draft.fromName} onChange={(event) => set({ fromName: event.target.value })} placeholder="Webnion" className={inputClass} />
+            <input id={`${id}-from-name`} value={draft.fromName} onChange={(event) => set({ fromName: event.target.value })} placeholder="Niyamah Tech Operations" className={inputClass} />
           </Field>
           <Field id={`${id}-from-email`} label="Sender email" hint="With Gmail, use the same address as the user name.">
-            <input id={`${id}-from-email`} type="email" value={draft.fromEmail} onChange={(event) => set({ fromEmail: event.target.value })} placeholder="hello@webnion.com" required className={inputClass} />
+            <input id={`${id}-from-email`} type="email" value={draft.fromEmail} onChange={(event) => set({ fromEmail: event.target.value })} placeholder="hello@niyamah.com" required className={inputClass} />
           </Field>
         </div>
 
@@ -270,7 +270,7 @@ const MediaCard = ({ data, onSaved }: { data: IntegrationsData; onSaved: (data: 
   const router = useRouter();
   const id = useId();
   const media = data.media;
-  const fresh = (value: MediaSettings) => ({ cloudName: value.cloudName, apiKey: '', apiSecret: '', folder: value.folder || 'webnion' });
+  const fresh = (value: MediaSettings) => ({ cloudName: value.cloudName, apiKey: '', apiSecret: '', folder: value.folder || 'niyamah-tech-operations' });
   const [draft, setDraft] = useState(() => fresh(media));
   const [busy, setBusy] = useState<'save' | 'test' | 'remove' | null>(null);
   const [result, setResult] = useState<Result>(null);
@@ -328,7 +328,7 @@ const MediaCard = ({ data, onSaved }: { data: IntegrationsData; onSaved: (data: 
             <input id={`${id}-cloud`} value={draft.cloudName} onChange={(event) => set({ cloudName: event.target.value })} placeholder="my-cloud" required autoComplete="off" spellCheck={false} className={inputClass} />
           </Field>
           <Field id={`${id}-folder`} label="Folder" hint="New uploads are kept in this folder.">
-            <input id={`${id}-folder`} value={draft.folder} onChange={(event) => set({ folder: event.target.value })} placeholder="webnion" required autoComplete="off" spellCheck={false} className={inputClass} />
+            <input id={`${id}-folder`} value={draft.folder} onChange={(event) => set({ folder: event.target.value })} placeholder="niyamah-tech-operations" required autoComplete="off" spellCheck={false} className={inputClass} />
           </Field>
         </div>
         <div className="grid gap-5 sm:grid-cols-2">

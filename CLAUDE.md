@@ -1,6 +1,6 @@
-# Webnion Frontend
+# Niyamah Tech Operations Frontend
 
-The Webnion marketing site: Next.js 16 App Router, React 19, TypeScript, Tailwind CSS 4. Bilingual (`/en`, `/bn`) with light
+The Niyamah Tech Operations marketing site: Next.js 16 App Router, React 19, TypeScript, Tailwind CSS 4. Bilingual (`/en`, `/bn`) with light
 and dark themes. **Read `DESIGN.md` before changing any UI.**
 
 ## Commands
