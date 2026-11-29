@@ -23,11 +23,11 @@ export const PageBanner = ({ titleLines, subtitle, homeHref, homeLabel, crumb }:
           </span>
         ))}
       </h1>
-      {subtitle && <p style={delay(700)} className="hero-fade mx-auto mt-5 max-w-xl text-sm text-white"><RichText text={subtitle} /></p>}
+      {subtitle && <p style={delay(700)} className="hero-fade mx-auto mt-5 max-w-xl text-sm text-on-primary"><RichText text={subtitle} /></p>}
       <nav style={delay(850)} aria-label={plainText(crumb)} className="hero-fade mt-6">
-        <ol className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-4 py-1.5 text-xs">
+        <ol className="inline-flex items-center gap-2 rounded-full border border-on-primary/30 bg-on-primary/10 px-4 py-1.5 text-xs">
           <li>
-            <Link href={homeHref} className="inline-flex items-center gap-1.5 py-1 text-white underline-offset-2 hover:underline">
+            <Link href={homeHref} className="inline-flex items-center gap-1.5 py-1 text-on-primary underline-offset-2 hover:underline">
               <House aria-hidden className="size-3.5" />
               <RichText text={homeLabel} />
             </Link>
