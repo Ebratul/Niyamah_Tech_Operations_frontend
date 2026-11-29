@@ -143,8 +143,9 @@ export const Header = ({ locale, nav, a11y, brand, links, button, contact, socia
     {/* The header is fixed, so it is out of the page's flow. This keeps its place, and the hero slides up behind it. */}
     <div aria-hidden className="h-[calc(4.5rem+1px)] xl:h-[calc(5rem+1px)]" />
     <header
+      data-theme={overHero ? 'dark' : undefined}
       className={`fixed inset-x-0 top-0 z-40 border-b transition-[background-color,border-color] duration-300 [will-change:transform] ${
-        overHero ? 'border-transparent bg-transparent' : 'border-line bg-bg dark:border-transparent dark:bg-black'
+        overHero ? 'on-brand border-transparent bg-transparent' : 'border-line bg-bg/90 backdrop-blur-md dark:border-transparent dark:bg-bg/90'
       }`}
     >
       <div className="container-page flex h-[4.5rem] items-center justify-between gap-2 sm:gap-4 xl:h-20">

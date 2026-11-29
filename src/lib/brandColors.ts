@@ -23,8 +23,8 @@ export const contrast = (a: string, b: string) => {
 const WHITE: Rgb = [255, 255, 255];
 const BLACK: Rgb = [0, 0, 0];
 // The darkest card colour in dark mode and the lightest grey card in light mode: text must read on both
-const DARK_SURFACE = '#17171f';
-const LIGHT_SURFACE = '#e2f5e4';
+const DARK_SURFACE = '#12261a';
+const LIGHT_SURFACE = '#f0fff0';
 const INK = '#050507';
 
 // Moves towards white or black in small steps until the text reads on the given background
@@ -51,6 +51,9 @@ export const brandPalette = (primaryHex: string) => {
     buttonContrast: contrast('#ffffff', format(primary)),
     // Text on the brand colour: white when it reads, otherwise the near-black ink, as on a light green
     onPrimary: contrast('#ffffff', format(primary)) >= 4.5 ? '#ffffff' : INK,
+    // The strong surfaces (hero, banners, footer): the colour darkened about halfway, and nearly to black
+    brandDeep: format(mix(primary, BLACK, 0.48)),
+    brandInk: format(mix(primary, BLACK, 0.83)),
   };
 };
 
@@ -58,5 +61,5 @@ export const brandPalette = (primaryHex: string) => {
 export const brandStyle = (primaryHex: string | undefined) => {
   if (!primaryHex || !/^#[0-9a-f]{6}$/i.test(primaryHex) || primaryHex.toLowerCase() === DEFAULT_PRIMARY) return null;
   const palette = brandPalette(primaryHex);
-  return `:root{--primary:${palette.primary};--primary-hover:${palette.primaryHover};--accent-dark:${palette.accentDark};--accent-light:${palette.accentLight};--on-primary:${palette.onPrimary}}`;
+  return `:root{--primary:${palette.primary};--primary-hover:${palette.primaryHover};--accent-dark:${palette.accentDark};--accent-light:${palette.accentLight};--on-primary:${palette.onPrimary};--brand-deep:${palette.brandDeep};--brand-ink:${palette.brandInk}}`;
 };

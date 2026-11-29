@@ -22,7 +22,7 @@ export const FeaturedProjects = ({ locale, t, a11y, projects }: FeaturedProjects
       </div>
 
       {/* A soft green light above the cards and a faint grid that fades out, on a deep green-black */}
-      <div className="projects-band band-dark section-y relative isolate mt-12 overflow-hidden bg-[#131620]!">
+      <div className="projects-band band-dark section-y relative isolate mt-12 overflow-hidden bg-brand-ink!">
         <div className="container-page">
           <ProjectCarousel locale={locale} projects={featured} viewLabel={t.viewProject} exploreLabel={t.explore} a11y={a11y} />
         </div>

@@ -18,7 +18,7 @@ export const Hero = ({ t, background }: { t: Dictionary['hero']; background: str
   const buttonAt = subtitleAt + 300;
 
   return (
-    <section id="top" className="hero-sky hero-screen relative isolate flex flex-col justify-center overflow-hidden">
+    <section id="top" data-theme="dark" className="hero-sky on-brand hero-screen relative isolate flex flex-col justify-center overflow-hidden">
       {background && <HeroMedia src={background} />}
       <div className="container-page flex flex-col items-center pb-16 pt-28 text-center sm:pt-32">
         <p style={delay(EYEBROW_AT)} className="hero-fade rounded-full border border-fg/20 bg-fg/[0.06] px-4 py-1.5 text-[13px] font-medium">

@@ -69,11 +69,11 @@ export default async function ContactPage({ params }: PageProps) {
 
   return (
     <PageShell locale={locale}>
-      <div className="bg-[#e8f8ea] dark:bg-bg">
+      <div className="bg-bg">
         <section
           id="top"
           aria-label={plainText(t.crumb)}
-          className="band-dark bg-[#0c0915]! bg-[radial-gradient(circle_at_15%_20%,color-mix(in_srgb,var(--primary)_24%,transparent),transparent_32%),radial-gradient(circle_at_86%_80%,color-mix(in_srgb,var(--primary)_14%,transparent),transparent_30%)]! px-5 pb-[185px] pt-16 text-center xl:pt-[79px]"
+          className="band-dark bg-brand-ink! bg-[radial-gradient(circle_at_15%_20%,color-mix(in_srgb,var(--primary)_24%,transparent),transparent_32%),radial-gradient(circle_at_86%_80%,color-mix(in_srgb,var(--primary)_14%,transparent),transparent_30%)]! px-5 pb-[185px] pt-16 text-center xl:pt-[79px]"
         >
           <p style={delay(100)} className="hero-fade inline-block rounded-full bg-white/[0.08] px-3.5 py-2 text-xs font-medium leading-[22px] text-[#c9efd6]"><RichText text={t.badge} /></p>
           <h1 className="mt-[27px] text-[clamp(2rem,7.5vw,4.25rem)] font-medium leading-[1.02] text-white [&:lang(bn)]:leading-[1.3] [&:lang(en)]:tracking-[-0.04em]">

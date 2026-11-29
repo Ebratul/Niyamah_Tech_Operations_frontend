@@ -37,7 +37,7 @@ export const en = {
   },
   hero: {
     eyebrow: 'Connecting Technology With Business Growth.',
-    titleLines: ['Build Trust. Reach More', 'Customers. Grow Your', 'Business.'],
+    titleLines: ['Build <i>Trust</i>. Reach More', 'Customers. Grow Your', '<i>Business</i>.'],
     subtitleLines: [
       'We design fast, modern, conversion-focused websites that build credibility',
       'and turn more visitors into real customers.',
@@ -56,7 +56,7 @@ export const en = {
     imageAlt: 'A laptop showing a fast website with a high performance score, better ranking and more conversions',
   },
   services: {
-    title: 'Websites, Software, And Automation For Better Sales.',
+    title: 'Websites, Software, And Automation For Better <i>Sales</i>.',
     cta: "Let's Discuss This Service",
     seeAll: 'See All Services',
   },
@@ -69,7 +69,7 @@ export const en = {
     items: ['Get More Customers', 'Build Customer Trust', 'Manage Work Smarter', 'Track & Improve Sales'],
   },
   projects: {
-    title: 'A Look At Some Of Our Recent Websites',
+    title: 'A Look At Some Of Our <i>Recent</i> Websites',
     subtitle: 'Explore some of the websites we have designed and developed to help businesses grow online.',
     viewProject: 'View project',
     explore: 'Explore More Portfolio',
@@ -90,7 +90,7 @@ export const en = {
     back: 'Back To Projects',
   },
   teamPage: {
-    titleLines: ['Meet Our Team'],
+    titleLines: ['Meet Our <i>Team</i>'],
     subtitle: 'Meet the people behind Niyamah Tech Operations who combine technology, creativity and strategy to build meaningful digital solutions.',
     crumb: 'Team',
     metaTitle: 'Our Team | Niyamah Tech Operations',
@@ -98,7 +98,7 @@ export const en = {
     empty: 'The team could not be loaded. Please try again shortly.',
   },
   servicePage: {
-    titleLines: ['Services Designed to Grow', 'Your Business'],
+    titleLines: ['Services Designed to <i>Grow</i>', 'Your Business'],
     subtitle: 'We provide end-to-end digital solutions, from strategy, design, and development to optimization, helping your business build trust, attract more customers, and achieve long-term growth online.',
     crumb: 'Services',
     metaTitle: 'Services | Niyamah Tech Operations',
@@ -111,7 +111,7 @@ export const en = {
     tagline: 'IT Solutions.',
   },
   projectPage: {
-    titleLines: ['Projects That Deliver Real', 'Results'],
+    titleLines: ['Projects That Deliver Real', '<i>Results</i>'],
     subtitle: "Take a closer look at how we've helped brands transform their ideas into powerful digital products that drive engagement, improve conversions, and create meaningful business growth.",
     crumb: 'Project',
     metaTitle: 'Projects | Niyamah Tech Operations',
@@ -127,7 +127,7 @@ export const en = {
   contactPage: {
     metaTitle: 'Contact | Niyamah Tech Operations',
     badge: 'Start a Conversation',
-    titleLines: ['Let\u2019s find the right digital', 'solution'],
+    titleLines: ['Let\u2019s find the <i>right</i> digital', 'solution'],
     subtitle: 'Book a strategy meeting, chat directly on WhatsApp, or share your project details. We will help you understand the right solution, timeline, and next steps.',
     crumb: 'Let\u2019s Talk About Your Project',
     meeting: {
@@ -200,7 +200,7 @@ export const en = {
     ],
   },
   caseStudiesPage: {
-    titleLines: ['Case Studies That Highlight', 'Real-World Results'],
+    titleLines: ['Case Studies That Highlight', '<i>Real-World</i> Results'],
     subtitle: 'Explore how strategic design, development, and execution helped businesses build trust, improve performance, and achieve measurable growth.',
     crumb: 'Case Studies',
     metaTitle: 'Case Studies | Niyamah Tech Operations',
@@ -214,7 +214,7 @@ export const en = {
     empty: 'No case studies found.',
   },
   reviewsPage: {
-    titleLines: ['Real Clients.', 'Real Words.'],
+    titleLines: ['Real Clients.', 'Real <i>Words</i>.'],
     subtitle: 'Hear it from the businesses we work with: their own videos first, then the messages they sent us.',
     crumb: 'Reviews',
     metaTitle: 'Client Reviews',
@@ -234,7 +234,7 @@ export const en = {
   },
   productsPage: {
     eyebrow: 'Explore Our Products',
-    titleLines: ['Digital products built to', 'move your business', 'forward.'],
+    titleLines: ['Digital products built to', 'move your business', '<i>forward</i>.'],
     subtitle: 'Discover ready-to-use Laravel software, website templates, plugins, web tools and customizable business systems.',
     metaTitle: 'Products | Niyamah Tech Operations',
     searchLabel: 'Search products',
@@ -274,7 +274,7 @@ export const en = {
     askProduct: 'Ask About This Product',
   },
   testimonials: {
-    title: 'Loved By Clients. Proven By Results.',
+    title: 'Loved By Clients. <i>Proven</i> By Results.',
     subtitle: 'We take pride in delivering real business value, clean design, and reliable digital solutions for our clients.',
     resultChip: 'Client Result',
     ratings: [
@@ -290,13 +290,13 @@ export const en = {
     label: 'How We Help Your Business Grow',
   },
   delivery: {
-    title: 'Real Projects, Delivered Face To Face',
+    title: 'Real Projects, Delivered <i>Face To Face</i>',
     subtitle: 'We sit with our clients, agree on a clear scope, and stay close long after the project is delivered.',
     cta: 'Contact Us',
   },
   process: {
     eyebrow: 'How It Works',
-    title: 'Our Simple 3-Step Process',
+    title: 'Our Simple <i>3-Step</i> Process',
     subtitle: 'No complicated process, no surprises. Here is exactly what happens when you contact us.',
     cta: 'Book A Free Consultation',
     steps: [
@@ -315,14 +315,14 @@ export const en = {
     ],
   },
   pricing: {
-    title: 'Choose The Right Solution For Your Business',
+    title: 'Choose The <i>Right</i> Solution For Your Business',
     cta: 'Book A Meeting',
     note: 'Project-based service. Final cost depends on features, pages, design quality, and business requirements.',
   },
   pricingPage: {
     metaTitle: 'Pricing',
     crumb: 'Pricing',
-    titleLines: ['Simple, Transparent', 'Pricing'],
+    titleLines: ['Simple, <i>Transparent</i>', 'Pricing'],
     subtitle: 'Clear starting prices for websites, online stores and custom platforms. Your final quote is confirmed before any work starts.',
     includedLabel: 'Every project includes',
     stepsTitleLead: 'What Happens',
@@ -336,22 +336,22 @@ export const en = {
     extrasCta: 'Ask About A Service',
   },
   team: {
-    title: 'The People Behind Niyamah Tech Operations',
+    title: 'The <i>People</i> Behind Niyamah Tech Operations',
     subtitle:
       'A focused team of developers, designers, and digital specialists working together to create reliable products and measurable business results.',
   },
   technologies: {
-    title: 'Powerful Technologies Behind Every Website',
+    title: 'Powerful Technologies Behind <i>Every</i> Website',
   },
   faq: {
     eyebrow: 'FAQs',
-    title: 'Frequently Asked Questions',
+    title: 'Frequently Asked <i>Questions</i>',
     cardTitle: 'Book A 15 Min Call',
     cardText: 'If you have any questions, book a free 15-minute call with us before you decide.',
     cardCta: 'Book A Free Call',
   },
   inquiry: {
-    title: 'Ready To Build Something That Wins?',
+    title: 'Ready To Build Something That <i>Wins</i>?',
     subtitle:
       "Your business deserves a digital presence that not only looks good but also performs with precision. We're ready when you are.",
     whatsappSmall: 'Send a message on',
@@ -441,7 +441,7 @@ export const en = {
   },
   blog: {
     crumb: 'Insights',
-    title: 'Insights & Guides',
+    title: 'Insights & <i>Guides</i>',
     subtitle: 'Practical advice on websites, apps and growing your business online.',
     sectionTitle: 'Latest Insights',
     sectionSubtitle: 'Ideas and practical guides from the Niyamah Tech Operations team.',

@@ -59,7 +59,7 @@ export const OutcomeCards = ({ locale, t, cards }: OutcomeCardsProps) => {
                   )}
                 </div>
 
-                <div className={`relative aspect-[5/4] overflow-clip rounded-xl bg-[#e2f5e4] lg:aspect-auto ${imageFirst ? 'lg:order-1' : ''}`}>
+                <div className={`relative aspect-[5/4] overflow-clip rounded-xl bg-surface-2 lg:aspect-auto ${imageFirst ? 'lg:order-1' : ''}`}>
                   <Image src={card.image} alt="" fill sizes="(min-width: 1024px) 484px, 100vw" className="outcome-image object-cover" />
                 </div>
               </article>

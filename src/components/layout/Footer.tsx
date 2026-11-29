@@ -55,7 +55,7 @@ export const Footer = ({ locale, t, nav, label, contact, brand, navigation, page
   ].filter((item) => item.value);
 
   return (
-    <footer className="site-footer border-t border-line bg-[#e8f8ea] dark:bg-surface">
+    <footer data-theme="dark" className="site-footer band-brand">
       <div className="container-page">
         {/* Phones: the about text across the top, Quick Links and Company side by side, then Services across. Desktop: four columns. */}
         <div className="grid grid-cols-2 gap-x-6 gap-y-10 pt-14 pb-10 lg:grid-cols-[1.5fr_0.8fr_0.85fr_1.1fr] lg:gap-x-10 xl:gap-x-12">

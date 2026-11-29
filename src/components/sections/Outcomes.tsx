@@ -16,7 +16,7 @@ export const Outcomes = async ({ t }: { t: Dictionary['outcomes'] }) => {
   return (
   <section aria-labelledby="outcomes-title" className="section-b">
     <div className="container-page">
-      <div className="rounded-[2rem] bg-[#e2f5e4] p-6 sm:p-10 lg:p-14 dark:bg-surface">
+      <div className="rounded-[2rem] bg-surface-2 p-6 sm:p-10 lg:p-14 dark:bg-surface">
         <div className="grid gap-10 md:grid-cols-2 lg:gap-14">
           <div className="flex flex-col justify-between gap-10">
             <LineReveal>

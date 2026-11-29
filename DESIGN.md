@@ -4,8 +4,10 @@ The source of truth for how the Niyamah Tech Operations website looks. Read this
 
 ## Direction
 
-Clean, simple and premium, with generous whitespace and real work on show. The brand colour is the green of the logo, `#3CB371`, and light pages sit on the logo's honeydew, `#F0FFF0`.
-Section backgrounds follow the client's reference images, and the site opens in dark mode. Fonts stay Poppins and Hind Siliguri.
+Clean, confident and premium, after the agency look of designmonks.co: neutral pages with white cards, one strong brand
+surface, short headings with one emphasised word, and real work on show. The brand is the logo's two greens: the bright
+`#3CB371` for buttons and accents, and the deep `#1F5E3D` fading to green-black `#0A2418` for the strong surfaces (hero,
+page banners, closing panel, footer). The logo's honeydew `#F0FFF0` is only a tint. The site opens in light mode.
 
 ## Size and alignment
 
@@ -43,27 +45,29 @@ footer's text colour and the number in semibold figures. Rows without a number a
 
 ## Homepage hero
 
-Follows the client's reference: charcoal `#1E1E1E` with a faint warm glow in two corners in dark mode, and a cream gradient from
-`#FFF3E9` in light mode. One primary button and a short description: one centred paragraph, at most 42rem wide, with its lines evened out
+The deep brand green in both themes (`.hero-sky`): `--brand-deep` to `--brand-ink`, a light of the brand colour behind the
+heading and a fine dot grid that fades towards the edges. It pins the light-on-green tokens (`on-brand`, with
+`data-theme="dark"` so the white logo and `dark:` styles apply), and so does the header while it sits over the hero. One primary button and a short description: one centred paragraph, at most 42rem wide, with its lines evened out
 (`text-wrap: balance`), so a long description reads as two or three lines of similar length, never one very wide line. The header sits on the hero's background until the page scrolls.
 
 **By default the hero has no image**, only the gradient above: the owner wants it simple. Admins can upload a background under **Hero Background**; the first visible one is shown, under a veil in the theme's colour (`.hero-media::after`), thicker behind the heading and solid at the foot so the image fades into the page, drifting very slowly. Hiding or deleting every background brings the gradient back.
 
 ## Light mode section colours
 
-Sampled from the client's references. Buttons and accents are brand green in every section. Pricing uses the white and grey of the client's image in both themes.
+Neutral `#FAFAFA` pages with white cards; honeydew only where a section needs a tint. Buttons and accents are brand green in every section.
 
 | Section | Background |
 | --- | --- |
-| Hero | Cream gradient from `#FFF3E9` |
+| Hero | Deep brand green with a dot grid, in both themes |
 | Client Trust | Project mosaic on black, logos on white in flat grey |
-| Customer Problems | Sky to pink |
+| Customer Problems | Honeydew fading to the page grey |
 | Services, Delivery Stories, Process, Pricing | White |
-| Business Outcomes | Soft green `#E2F5E4` rounded card on honeydew |
-| Featured Projects | Title on white, cards on navy `#131620` |
-| Testimonials | Title on honeydew, reviews on light green `#E8F8EA` |
-| FAQs | Grey `#F6F6F6` with a peach glow |
-| Final Inquiry and footer | Light green `#E8F8EA`, with a dark lit panel in Final Inquiry |
+| Business Outcomes | Honeydew (`surface-2`) rounded card on the page grey |
+| Featured Projects | Title on the page grey, cards on `brand-ink` |
+| Testimonials | Title on the page grey, reviews on honeydew (`surface-2`) |
+| FAQs | Page grey with a soft green glow |
+| Final Inquiry and footer | Page grey with the brand-green panel; the footer is `band-brand` |
+| Page banners | `band-brand` card, 28px corners |
 
 Client logos in the Client Trust row are drawn in one colour, so they need a transparent background.
 
@@ -73,27 +77,37 @@ Tokens live in `src/app/globals.css` as CSS variables and are exposed to Tailwin
 
 | Token | Dark | Light | Use |
 | --- | --- | --- | --- |
-| `bg` | `#050507` | `#F0FFF0` | Page (honeydew in light) |
-| `surface` | `#0E0E13` | `#FFFFFF` | Cards, alternate sections |
-| `surface-2` | `#16161D` | `#E2F5E4` | Chips, image backdrops |
-| `fg` | `#F6F6F9` | `#0F1F14` | Text |
-| `muted` | `#A3A3B2` | `#4F6356` | Secondary text |
-| `line` | white 10% | ink 10% | Hairlines |
+| `bg` | `#06110B` | `#FAFAFA` | Page |
+| `surface` | `#0C1A12` | `#FFFFFF` | Cards, alternate sections |
+| `surface-2` | `#12261A` | `#F0FFF0` | Tinted sections, chips, image backdrops |
+| `fg` | `#F5F7F6` | `#0A0A0A` | Text |
+| `muted` | `#9FB0A6` | `#525252` | Secondary text |
+| `line` | white 10% | `#E5E5E5` | Hairlines |
 | `primary` | `#3CB371` | `#3CB371` | Button backgrounds and card borders |
 | `on-primary` | `#050507` | `#050507` | Text on `primary`: white reads at only 2.7:1 on this green, so it is ink |
 | `primary-hover` | `#32955E` | `#32955E` | Button hover |
-| `accent` | `#8AD1AA` | `#28774B` | Coloured text and icons |
-| `tint` | green 16% | green 10% | Chips and selected states |
+| `accent` | `#8AD1AA` | `#2A7E50` | Coloured text and icons |
+| `brand-deep` | `#1F5E3D` | `#1F5E3D` | Top of the strong brand surfaces |
+| `brand-ink` | `#0A2418` | `#0A2418` | Bottom of the strong brand surfaces, dark bands |
+| `tint` | green 16% | green 12% | Chips and selected states |
 
 - Never use `primary` as text on dark surfaces: use `accent`, which keeps its contrast in both themes.
-- **The brand colour can change.** An admin picks one colour under Brand; `lib/brandColors.ts` derives `--primary-hover`, `--accent-dark`, `--accent-light` (stepped until they reach 4.5 contrast) and `--on-primary` (white when it reaches 4.5 on the colour, otherwise ink) and `BrandStyle` writes them on `:root`. Never write the green as a literal, and write text on it as `text-on-primary`, never `text-white`: use `var(--primary)`, `var(--accent)`, `var(--accent-dark)` on always-dark cards, and `color-mix(in srgb, var(--primary) N%, transparent)` for tints and glows.
+- **The brand colour can change.** An admin picks one colour under Brand; `lib/brandColors.ts` derives `--primary-hover`, `--accent-dark`, `--accent-light` (stepped until they reach 4.5 contrast) `--on-primary` (white when it reaches 4.5 on the colour, otherwise ink), and `--brand-deep` / `--brand-ink` (the colour darkened 48% and 83%), and `BrandStyle` writes them on `:root`. Never write the green as a literal, and write text on it as `text-on-primary`, never `text-white`: use `var(--primary)`, `var(--accent)`, `var(--accent-dark)` on always-dark cards, and `color-mix(in srgb, var(--primary) N%, transparent)` for tints and glows.
 - Logos and the site name come from Brand too (`getBrand`), so components take them as props instead of hard-coding `/images/brand/…`.
 - Green `#25D366` is for WhatsApp only. Amber is for review stars only.
 - `.band-dark` keeps a section dark in both themes by pinning the dark tokens (Featured Projects, project mosaic, Technologies).
+- `band-brand` is the strong brand surface (gradient, glow and dot grid) with light-on-green tokens: page banners and the
+  footer. `on-brand` gives the same tokens without the background (the hero and the header over it). Put
+  `data-theme="dark"` on the same element so the white logo and `dark:` styles apply inside.
 
 ## Type
 
-- English: Poppins. Bangla: Hind Siliguri, matched to the client's reference. Poppins comes first in the stack on both languages, so Latin words on Bangla pages stay in Poppins and Bengali letters fall through to Hind Siliguri. Bangla digits use Noto Sans Bengali (`public/fonts`), because Hind Siliguri's ১ reads as a cut-off character. Weights 400 to 700.
+- English: Red Hat Display for headings (`--font-heading`, set on h1 to h3) and Outfit for text (`--font`). Bangla: Hind
+  Siliguri. The Latin face comes first in each stack, so Latin words on Bangla pages keep it and Bengali letters fall
+  through to Hind Siliguri.
+- One word of a heading may be written in `<i>` in the text (the dictionaries, Website Text): it shows in Playfair Display
+  italic (`--font-accent`), as in "Build <i>Trust</i>". Keep it to one word or short phrase per heading. Bengali has no
+  italics, so on Bangla pages the word takes the accent colour instead. Bangla digits use Noto Sans Bengali (`public/fonts`), because Hind Siliguri's ১ reads as a cut-off character. Weights 400 to 700.
 - Bangla gets zero letter-spacing and taller line-height, because negative tracking breaks conjuncts.
   Never add `tracking-*` to text that can be Bangla without scoping it to `[&:lang(en)]`.
 - Section headings: weight 500 at 44px on desktop. Delivery Stories alone uses semibold uppercase as a deliberate change of pace.

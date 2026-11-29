@@ -30,7 +30,7 @@ export const FinalInquiry = async ({ locale, t, closeLabel, services, plans }: F
   const contact = await getContact();
 
   return (
-    <section id={SECTION_IDS.contact} aria-labelledby="inquiry-title" className="section-y flush-dark bg-[#e8f8ea] dark:bg-surface">
+    <section id={SECTION_IDS.contact} aria-labelledby="inquiry-title" className="section-y flush-dark bg-bg">
       <div className="container-page">
         {/* A dark panel in both themes, lit by two curved green lines rising from its lower corners and a short line at the top */}
         <div className="inquiry-panel band-dark relative isolate overflow-hidden rounded-[2rem] px-5 py-20 text-center sm:px-10 lg:py-28">
