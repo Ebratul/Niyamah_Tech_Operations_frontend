@@ -84,7 +84,7 @@ export const AdminNav = ({ user, newInquiries, brand }: { user: AdminUser; newIn
                     <Link href={href} aria-current={active ? 'page' : undefined} className={linkClass(active)}>
                       <Icon aria-hidden className={iconClass(active)} />
                       {label}
-                      {badge !== null && <span className="ml-auto rounded-full bg-primary px-1.5 py-0.5 text-[0.6875rem] font-semibold tabular-nums text-white">{badge}</span>}
+                      {badge !== null && <span className="ml-auto rounded-full bg-primary px-1.5 py-0.5 text-[0.6875rem] font-semibold tabular-nums text-on-primary">{badge}</span>}
                     </Link>
                   </li>
                 );
@@ -96,7 +96,7 @@ export const AdminNav = ({ user, newInquiries, brand }: { user: AdminUser; newIn
 
       <div className="hidden border-t border-line p-4 lg:block">
         <div className="flex items-center gap-3 px-2 pb-3">
-          <span aria-hidden className="grid size-9 shrink-0 place-items-center rounded-full bg-primary text-sm font-semibold text-white">{user.name.charAt(0).toUpperCase()}</span>
+          <span aria-hidden className="grid size-9 shrink-0 place-items-center rounded-full bg-primary text-sm font-semibold text-on-primary">{user.name.charAt(0).toUpperCase()}</span>
           <span className="min-w-0">
             <span className="block truncate text-sm font-medium">{user.name}</span>
             <span className="block truncate text-xs text-muted">{user.email}</span>

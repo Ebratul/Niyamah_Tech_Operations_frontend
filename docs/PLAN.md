@@ -17,14 +17,14 @@ and no generated-by footer, so Claude never appears as a GitHub contributor.
 
 | Token | Value | Source |
 | --- | --- | --- |
-| Brand purple | `#8224E3` | the Niyamah Tech Operations logo, for all buttons and accents (see `DESIGN.md`) |
+| Brand green | `#3CB371`, honeydew `#F0FFF0` | the Niyamah Tech Operations logo, for all buttons and accents (see `DESIGN.md`) |
 | Black canvas | `#010101` | sampled from the live hero |
 | Planet rim blue | `#0E59AF` to `#3B82F6` | sampled from the live hero |
 | WhatsApp green | `#25D366` | live floating button only |
 | English font | Poppins | brief |
 | Bangla font | Hind Siliguri | brief |
 
-Section backgrounds follow the reference images, and buttons and accents use the brand purple. Fonts stay Poppins / Hind Siliguri,
+Section backgrounds follow the reference images, and buttons and accents use the brand green. Fonts stay Poppins / Hind Siliguri,
 the site opens in dark mode, and it shows at 110% from 768px up.
 
 ## 3. Homepage flow and layout reference
@@ -73,7 +73,7 @@ HTML-escaped email template, no default admin password.
 - i18n: typed dictionaries in `src/i18n/`; the language switch swaps both copy and font, with Bangla-specific
   line-height and letter-spacing and localized numerals.
 - Theme: CSS variables on `html[data-theme]`, set by an inline script before paint to avoid a flash, saved in
-  `localStorage`. Dark is the default because it matches the brand hero.
+  `localStorage`. Light is the default (Brand → default theme), on the logo's honeydew.
 - Data: server components fetch `/home` with ISR (60 seconds). If the API is down at runtime the last good page is
   served; at build time static sections still render.
 - Floating WhatsApp button, sticky header, mobile menu, skip link, reduced-motion support.

@@ -21,7 +21,7 @@ export const Testimonials = ({ locale, t, a11y, testimonials }: TestimonialsProp
       <SectionHeading id="testimonials-title" title={t.title} subtitle={t.subtitle} />
     </div>
 
-    <div className="section-y mt-12 bg-[#f7f7fe] dark:bg-surface">
+    <div className="section-y mt-12 bg-[#e8f8ea] dark:bg-surface">
       <div className="container-page">
         <RatingSummary locale={locale} t={t} a11y={a11y} testimonials={testimonials} />
 

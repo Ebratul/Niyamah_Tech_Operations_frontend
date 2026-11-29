@@ -313,7 +313,7 @@ export const BlocksField = ({ value, onChange, only, bothRequired }: ValueProps<
             role="tab"
             aria-selected={lang === code}
             onClick={() => setLang(code)}
-            className={`rounded-full px-4 py-1.5 text-xs font-medium transition-colors duration-200 ${lang === code ? 'bg-primary text-white' : 'text-muted hover:text-fg'}`}
+            className={`rounded-full px-4 py-1.5 text-xs font-medium transition-colors duration-200 ${lang === code ? 'bg-primary text-on-primary' : 'text-muted hover:text-fg'}`}
           >
             {code === 'en' ? `English (${value.en.length})` : `বাংলা (${value.bn.length})`}
           </button>

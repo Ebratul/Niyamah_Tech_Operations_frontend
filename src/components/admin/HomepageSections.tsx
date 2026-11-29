@@ -85,7 +85,7 @@ export const HomepageSections = ({ hidden: initial }: { hidden: string[] }) => {
                     aria-label={`Show ${section.label} on the homepage`}
                     disabled={saving !== null}
                     onClick={() => void toggle(section.key, section.label)}
-                    className={`inline-flex min-h-10 items-center gap-2 rounded-full px-4 text-xs font-semibold transition-colors duration-200 disabled:opacity-60 ${isHidden ? 'border border-line text-muted hover:text-white' : 'bg-primary text-white hover:bg-primary-hover'}`}
+                    className={`inline-flex min-h-10 items-center gap-2 rounded-full px-4 text-xs font-semibold transition-colors duration-200 disabled:opacity-60 ${isHidden ? 'border border-line text-muted hover:text-white' : 'bg-primary text-on-primary hover:bg-primary-hover'}`}
                   >
                     {isHidden ? <EyeOff aria-hidden className="size-3.5" /> : <Eye aria-hidden className="size-3.5" />}
                     {saving === section.key ? 'Saving…' : isHidden ? 'Hidden' : 'Shown'}

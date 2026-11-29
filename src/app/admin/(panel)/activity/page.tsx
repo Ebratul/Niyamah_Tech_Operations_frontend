@@ -65,7 +65,7 @@ export default async function ActivityLogPage({ searchParams }: PageProps) {
               key={filter.value}
               href={href({ action: filter.value })}
               aria-current={active ? 'true' : undefined}
-              className={`inline-flex min-h-9 shrink-0 items-center rounded-full border px-4 text-xs font-medium transition-colors duration-200 ${active ? 'border-primary bg-primary text-white' : 'border-line text-muted hover:border-accent/60 hover:text-white'}`}
+              className={`inline-flex min-h-9 shrink-0 items-center rounded-full border px-4 text-xs font-medium transition-colors duration-200 ${active ? 'border-primary bg-primary text-on-primary' : 'border-line text-muted hover:border-accent/60 hover:text-white'}`}
             >
               {filter.label}
             </Link>

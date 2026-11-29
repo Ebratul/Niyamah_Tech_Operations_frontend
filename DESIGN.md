@@ -4,7 +4,7 @@ The source of truth for how the Niyamah Tech Operations website looks. Read this
 
 ## Direction
 
-Clean, simple and premium, with generous whitespace and real work on show. The brand colour is the purple of the logo, `#8224E3`.
+Clean, simple and premium, with generous whitespace and real work on show. The brand colour is the green of the logo, `#3CB371`, and light pages sit on the logo's honeydew, `#F0FFF0`.
 Section backgrounds follow the client's reference images, and the site opens in dark mode. Fonts stay Poppins and Hind Siliguri.
 
 ## Size and alignment
@@ -26,7 +26,7 @@ Below 1280px the menu button opens a panel that slides in from the right (`menu-
 page. It has a rounded inner edge and a soft glow of the brand colour behind its top corner, drawn as a gradient.
 No blur filters in or behind the panel: phones recompute them on every frame, which made the slide stutter. Logo and a
 round close button on top, then a small "Menu" label and the links in large type, each numbered (01, 02…, Bangla digits in
-Bangla) with a hairline between them and a small arrow; the current page is purple with a dot instead of the arrow. At the
+Bangla) with a hairline between them and a small arrow; the current page is green with a dot instead of the arrow. At the
 foot, kept within the thumb's reach: "Get in touch" with the email, phone and up to three social icons, then the meeting
 button in the same pill-with-black-circle style as the desktop button. The label, links and foot rise in one after another.
 Letter-spaced capitals are English only, as spacing breaks up Bengali letters. The page underneath does not scroll; Escape, a tap on the dimmed
@@ -51,7 +51,7 @@ Follows the client's reference: charcoal `#1E1E1E` with a faint warm glow in two
 
 ## Light mode section colours
 
-Sampled from the client's references. Buttons and accents are brand purple in every section. Pricing uses the white and grey of the client's image in both themes.
+Sampled from the client's references. Buttons and accents are brand green in every section. Pricing uses the white and grey of the client's image in both themes.
 
 | Section | Background |
 | --- | --- |
@@ -59,11 +59,11 @@ Sampled from the client's references. Buttons and accents are brand purple in ev
 | Client Trust | Project mosaic on black, logos on white in flat grey |
 | Customer Problems | Sky to pink |
 | Services, Delivery Stories, Process, Pricing | White |
-| Business Outcomes | Beige `#F7EEE8` rounded card on white |
+| Business Outcomes | Soft green `#E2F5E4` rounded card on honeydew |
 | Featured Projects | Title on white, cards on navy `#131620` |
-| Testimonials | Title on white, reviews on lavender `#F7F7FE` |
+| Testimonials | Title on honeydew, reviews on light green `#E8F8EA` |
 | FAQs | Grey `#F6F6F6` with a peach glow |
-| Final Inquiry and footer | Cream `#FAF2E6`, with a dark lit panel in Final Inquiry |
+| Final Inquiry and footer | Light green `#E8F8EA`, with a dark lit panel in Final Inquiry |
 
 Client logos in the Client Trust row are drawn in one colour, so they need a transparent background.
 
@@ -73,19 +73,20 @@ Tokens live in `src/app/globals.css` as CSS variables and are exposed to Tailwin
 
 | Token | Dark | Light | Use |
 | --- | --- | --- | --- |
-| `bg` | `#050507` | `#FFFFFF` | Page |
-| `surface` | `#0E0E13` | `#F7F6FB` | Cards, alternate sections |
-| `surface-2` | `#16161D` | `#EFEDF8` | Chips, image backdrops |
-| `fg` | `#F6F6F9` | `#0E0E14` | Text |
-| `muted` | `#A3A3B2` | `#5A5A6C` | Secondary text |
+| `bg` | `#050507` | `#F0FFF0` | Page (honeydew in light) |
+| `surface` | `#0E0E13` | `#FFFFFF` | Cards, alternate sections |
+| `surface-2` | `#16161D` | `#E2F5E4` | Chips, image backdrops |
+| `fg` | `#F6F6F9` | `#0F1F14` | Text |
+| `muted` | `#A3A3B2` | `#4F6356` | Secondary text |
 | `line` | white 10% | ink 10% | Hairlines |
-| `primary` | `#8224E3` | `#8224E3` | Button backgrounds and card borders (white text only) |
-| `primary-hover` | `#6C1BC2` | `#6C1BC2` | Button hover |
-| `accent` | `#B78CF5` | `#6C1BC2` | Coloured text and icons |
-| `tint` | purple 16% | purple 8% | Chips and selected states |
+| `primary` | `#3CB371` | `#3CB371` | Button backgrounds and card borders |
+| `on-primary` | `#050507` | `#050507` | Text on `primary`: white reads at only 2.7:1 on this green, so it is ink |
+| `primary-hover` | `#32955E` | `#32955E` | Button hover |
+| `accent` | `#8AD1AA` | `#28774B` | Coloured text and icons |
+| `tint` | green 16% | green 10% | Chips and selected states |
 
 - Never use `primary` as text on dark surfaces: use `accent`, which keeps its contrast in both themes.
-- **The brand colour can change.** An admin picks one colour under Brand; `lib/brandColors.ts` derives `--primary-hover`, `--accent-dark` and `--accent-light` (stepped until they reach 4.5 contrast) and `BrandStyle` writes them on `:root`. Never write the purple as a literal: use `var(--primary)`, `var(--accent)`, `var(--accent-dark)` on always-dark cards, and `color-mix(in srgb, var(--primary) N%, transparent)` for tints and glows.
+- **The brand colour can change.** An admin picks one colour under Brand; `lib/brandColors.ts` derives `--primary-hover`, `--accent-dark`, `--accent-light` (stepped until they reach 4.5 contrast) and `--on-primary` (white when it reaches 4.5 on the colour, otherwise ink) and `BrandStyle` writes them on `:root`. Never write the green as a literal, and write text on it as `text-on-primary`, never `text-white`: use `var(--primary)`, `var(--accent)`, `var(--accent-dark)` on always-dark cards, and `color-mix(in srgb, var(--primary) N%, transparent)` for tints and glows.
 - Logos and the site name come from Brand too (`getBrand`), so components take them as props instead of hard-coding `/images/brand/…`.
 - Green `#25D366` is for WhatsApp only. Amber is for review stars only.
 - `.band-dark` keeps a section dark in both themes by pinning the dark tokens (Featured Projects, project mosaic, Technologies).
@@ -110,7 +111,7 @@ Tokens live in `src/app/globals.css` as CSS variables and are exposed to Tailwin
 - **Client logos:** full-colour logos on white tiles, in a row that moves right to left.
 - **Project mosaic:** no border, no movement and no text on hover, only the images.
 - **Image cards:** service, product, case study, team, project, review and delivery cards share one look, taken from the client's reference: a large image, 24px corners, and text on a dark gradient at the bottom in both themes. Cards with more text use `imageCardClass` and `imageCardBodyClass`. They have no border at rest and a light `primary/40` one on hover, and images do not zoom. Project cards keep a `primary` border, using `ProjectCard`. Review cards have a glass play button that turns brand purple on hover. On the Reviews page the client's name and company sit under each card instead, so screenshots of messages stay readable, and short last rows are centred.
-- **Filter chips (`FilterChips`, Portfolio and Case Studies):** pill links, the selected one solid brand purple. On phones one row that scrolls sideways from
+- **Filter chips (`FilterChips`, Portfolio and Case Studies):** pill links, the selected one solid brand green. On phones one row that scrolls sideways from
   edge to edge, starting on the page's 20px gutter so it lines up with the cards; from 640px the chips wrap and centre. Case
   study chips show the part of the category that differs ("Travel", not "Travel Website Development").
 - **FAQs:** an arrow points right while a question is closed and turns down when it opens.
@@ -122,7 +123,7 @@ Tokens live in `src/app/globals.css` as CSS variables and are exposed to Tailwin
 - **Taka on the Bangla site:** prices are entered in dollars; with "Prices In Taka" on (Contact & Links), the Bangla pricing cards and products show ৳ first, at the admin's rate, rounded to the chosen step, in Bangla digits with lakh grouping (৳২,৪৩,৯০০).
 - **Pricing plans:** three plans (Free, Starter, Enterprise), laid out after the client's ChatGPT reference: name and badge, tagline, price with a small symbol and an optional label beside it, a full-width pill button, a hairline, ticked features, and an optional note at the foot. Cards have 24px corners and the standard `gap-5`, and all line up. The highlighted plan stands out through colour only: a lavender fill, `primary` border and ring, filled ticks and a brand glow. The label, button text, features and note are set per plan in the admin panel.
 - **Pricing buttons:** `plan-btn` lifts the button, passes a light across it and slides in an arrow on hover and keyboard focus.
-- **Final Inquiry:** a dark panel with 32px corners inside `container-page`, in both themes, after the client's Revilo reference: two curved lines of purple light rising from the lower corners, a short glowing line at the top, and glass buttons. It has the normal section space above and below.
+- **Final Inquiry:** a dark panel with 32px corners inside `container-page`, in both themes, after the client's Revilo reference: two curved lines of green light rising from the lower corners, a short glowing line at the top, and glass buttons. It has the normal section space above and below.
 - **Header and footer content** comes from the admin's Menu & Footer screen: menu links, the header button's link, both footer link columns, social links (icons from Simple Icons; LinkedIn is drawn as its letters because that set dropped it) and any number of offices. The copyright year is the current year.
 - **Footer:** flat background with no gradients and no cards. Brand and links on top, a contact row under a hairline, the name faintly across the full width in its own band so it never runs behind content, then the copyright, Privacy Policy and Crafted in Dhaka & Rome on the left, clear of the WhatsApp button. Text is `fg/85` (`white/85` in dark mode), brighter than `muted`, and links turn pure white on hover in dark mode and the full brand purple `primary` in light mode.
 - **Problems picture:** the right side of the Problems card is one picture in a thin glass frame (`border-white/10`, 1.5rem corners, a soft drop shadow), cropped to 3:2. The admin sets it under Contact & Links; its description is Website Text → Problems → Image Alt.

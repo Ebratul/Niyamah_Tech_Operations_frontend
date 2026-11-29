@@ -61,7 +61,7 @@ export const InquiryDialog = ({ locale, t, closeLabel, options }: InquiryDialogP
             type="button"
             onClick={() => dialog.current?.close()}
             aria-label={plainText(closeLabel)}
-            className="grid size-10 shrink-0 place-items-center rounded-full bg-primary text-white transition-colors duration-200 hover:bg-primary-hover"
+            className="grid size-10 shrink-0 place-items-center rounded-full bg-primary text-on-primary transition-colors duration-200 hover:bg-primary-hover"
           >
             <X aria-hidden className="size-5" />
           </button>

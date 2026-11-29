@@ -149,7 +149,7 @@ export const TextEditor = ({ defaults, saved, initialGroup, initialQuery }: Text
         Any text can use <code className="text-accent">&lt;br&gt;</code> (or Enter in a large box) for a new line,{' '}
         <code className="text-accent">&lt;b&gt;bold&lt;/b&gt;</code>, <code className="text-accent">&lt;i&gt;italic&lt;/i&gt;</code>,{' '}
         <code className="text-accent">&lt;u&gt;underline&lt;/u&gt;</code>, <code className="text-accent">&lt;small&gt;smaller&lt;/small&gt;</code> and{' '}
-        <code className="text-accent">&lt;span style=&quot;color:#8224E3&quot;&gt;a colour&lt;/span&gt;</code>. A preview shows under the box. Other tags
+        <code className="text-accent">&lt;span style=&quot;color:#3CB371&quot;&gt;a colour&lt;/span&gt;</code>. A preview shows under the box. Other tags
         are shown exactly as typed.
       </div>
 

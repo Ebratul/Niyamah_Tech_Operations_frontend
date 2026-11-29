@@ -24,7 +24,8 @@ const WHITE: Rgb = [255, 255, 255];
 const BLACK: Rgb = [0, 0, 0];
 // The darkest card colour in dark mode and the lightest grey card in light mode: text must read on both
 const DARK_SURFACE = '#17171f';
-const LIGHT_SURFACE = '#efedf8';
+const LIGHT_SURFACE = '#e2f5e4';
+const INK = '#050507';
 
 // Moves towards white or black in small steps until the text reads on the given background
 const readableOn = (start: Rgb, toward: Rgb, background: string) => {
@@ -35,7 +36,7 @@ const readableOn = (start: Rgb, toward: Rgb, background: string) => {
   return format(toward);
 };
 
-export const DEFAULT_PRIMARY = '#8224e3';
+export const DEFAULT_PRIMARY = '#3cb371';
 
 export const brandPalette = (primaryHex: string) => {
   const primary = parse(primaryHex);
@@ -43,11 +44,13 @@ export const brandPalette = (primaryHex: string) => {
   return {
     primary: format(primary),
     primaryHover: format(hover),
-    // Starting points match the original purple's lighter and darker text shades
+    // Starting points match the original green's lighter and darker text shades
     accentDark: readableOn(mix(primary, WHITE, 0.4), WHITE, DARK_SURFACE),
     accentLight: readableOn(hover, BLACK, LIGHT_SURFACE),
     // White button text on the brand colour
     buttonContrast: contrast('#ffffff', format(primary)),
+    // Text on the brand colour: white when it reads, otherwise the near-black ink, as on a light green
+    onPrimary: contrast('#ffffff', format(primary)) >= 4.5 ? '#ffffff' : INK,
   };
 };
 
@@ -55,5 +58,5 @@ export const brandPalette = (primaryHex: string) => {
 export const brandStyle = (primaryHex: string | undefined) => {
   if (!primaryHex || !/^#[0-9a-f]{6}$/i.test(primaryHex) || primaryHex.toLowerCase() === DEFAULT_PRIMARY) return null;
   const palette = brandPalette(primaryHex);
-  return `:root{--primary:${palette.primary};--primary-hover:${palette.primaryHover};--accent-dark:${palette.accentDark};--accent-light:${palette.accentLight}}`;
+  return `:root{--primary:${palette.primary};--primary-hover:${palette.primaryHover};--accent-dark:${palette.accentDark};--accent-light:${palette.accentLight};--on-primary:${palette.onPrimary}}`;
 };

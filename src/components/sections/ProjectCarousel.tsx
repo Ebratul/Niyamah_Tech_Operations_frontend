@@ -207,7 +207,7 @@ export const ProjectCarousel = ({ locale, projects, viewLabel, exploreLabel, a11
           className="group inline-flex min-h-11 items-center gap-3 text-[0.9375rem] font-medium text-white transition-colors duration-200 hover:text-accent"
         >
           <RichText text={exploreLabel} />
-          <span aria-hidden className="grid size-9 place-items-center rounded-full border border-white/20 transition-[background-color,border-color,transform] duration-300 group-hover:translate-x-1 group-hover:border-primary group-hover:bg-primary group-hover:text-white motion-reduce:group-hover:translate-x-0">
+          <span aria-hidden className="grid size-9 place-items-center rounded-full border border-white/20 transition-[background-color,border-color,transform] duration-300 group-hover:translate-x-1 group-hover:border-primary group-hover:bg-primary group-hover:text-on-primary motion-reduce:group-hover:translate-x-0">
             <ArrowRight className="size-4" />
           </span>
         </Link>
@@ -217,7 +217,7 @@ export const ProjectCarousel = ({ locale, projects, viewLabel, exploreLabel, a11
             onClick={() => move(-1)}
             disabled={!loops && position === 0}
             aria-label={plainText(a11y.previous)}
-            className="grid size-11 place-items-center rounded-full bg-primary text-white transition-colors duration-200 hover:bg-primary-hover disabled:opacity-40"
+            className="grid size-11 place-items-center rounded-full bg-primary text-on-primary transition-colors duration-200 hover:bg-primary-hover disabled:opacity-40"
           >
             <ChevronLeft aria-hidden className="size-5" />
           </button>
@@ -226,7 +226,7 @@ export const ProjectCarousel = ({ locale, projects, viewLabel, exploreLabel, a11
             onClick={() => move(1)}
             disabled={!loops && position >= maxPosition}
             aria-label={plainText(a11y.next)}
-            className="grid size-11 place-items-center rounded-full bg-primary text-white transition-colors duration-200 hover:bg-primary-hover disabled:opacity-40"
+            className="grid size-11 place-items-center rounded-full bg-primary text-on-primary transition-colors duration-200 hover:bg-primary-hover disabled:opacity-40"
           >
             <ChevronRight aria-hidden className="size-5" />
           </button>

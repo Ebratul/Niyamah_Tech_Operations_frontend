@@ -6,7 +6,7 @@ import { Fragment, type ReactNode } from 'react';
 //   <i> / <em>                italic
 //   <u>                       underline
 //   <small>                   smaller text
-//   <span style="color:#8224E3">  a colour, written as a hex code
+//   <span style="color:#3CB371">  a colour, written as a hex code
 // The text is never inserted as HTML. It is read tag by tag and turned into React elements, so nothing in it can run.
 // Any other tag, such as <script> or <div>, is shown exactly as it was typed, as plain text: an article that mentions
 // the <title> tag keeps its words, and an admin sees at once that a tag is not supported.

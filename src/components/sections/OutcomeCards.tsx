@@ -43,7 +43,7 @@ export const OutcomeCards = ({ locale, t, cards }: OutcomeCardsProps) => {
                     <ul className="mt-5 grid gap-x-5 gap-y-2.5 sm:grid-cols-2">
                       {card.points.map((point) => (
                         <li key={point} className="flex items-start gap-2.5 text-[0.8125rem] font-medium leading-snug">
-                          <span aria-hidden className="mt-px grid size-[1.125rem] shrink-0 place-items-center rounded-full bg-primary text-white">
+                          <span aria-hidden className="mt-px grid size-[1.125rem] shrink-0 place-items-center rounded-full bg-primary text-on-primary">
                             <Check className="size-3" strokeWidth={3} />
                           </span>
                           <RichText text={point} />
@@ -59,7 +59,7 @@ export const OutcomeCards = ({ locale, t, cards }: OutcomeCardsProps) => {
                   )}
                 </div>
 
-                <div className={`relative aspect-[5/4] overflow-clip rounded-xl bg-[#f3f0fb] lg:aspect-auto ${imageFirst ? 'lg:order-1' : ''}`}>
+                <div className={`relative aspect-[5/4] overflow-clip rounded-xl bg-[#e2f5e4] lg:aspect-auto ${imageFirst ? 'lg:order-1' : ''}`}>
                   <Image src={card.image} alt="" fill sizes="(min-width: 1024px) 484px, 100vw" className="outcome-image object-cover" />
                 </div>
               </article>

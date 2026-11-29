@@ -45,7 +45,7 @@ const VideoCard = ({ item, t, unsupported }: { item: Testimonial; t: Dictionary[
           <button type="button" onClick={() => setPlaying(true)} aria-label={plainText(`${t.play}: ${item.name}`)} className="group/play relative block size-full">
             <Image src={item.image} alt="" fill sizes="(min-width: 1280px) 300px, (min-width: 1024px) 380px, (min-width: 640px) 46vw, 92vw" className="object-cover object-top" />
             <span aria-hidden className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
-            <span aria-hidden className="review-play absolute left-1/2 top-1/2 grid size-[4.5rem] -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-black/45 text-white transition-colors duration-300 group-hover/play:bg-primary group-focus-visible/play:bg-primary lg:bg-white/20 lg:backdrop-blur-md">
+            <span aria-hidden className="review-play absolute left-1/2 top-1/2 grid size-[4.5rem] -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-black/45 text-on-primary transition-colors duration-300 group-hover/play:bg-primary group-focus-visible/play:bg-primary lg:bg-white/20 lg:backdrop-blur-md">
               <Play className="ml-1 size-7 fill-current" />
             </span>
           </button>

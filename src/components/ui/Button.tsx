@@ -30,7 +30,7 @@ interface PrimaryLinkProps {
 export const PrimaryLink = ({ href, children, className = '', size = 'sm' }: PrimaryLinkProps) => (
   <Link
     href={href}
-    className={`group ${base} ${PRIMARY_SIZES[size].link} bg-primary text-white hover:bg-primary-hover ${className}`}
+    className={`group ${base} ${PRIMARY_SIZES[size].link} bg-primary text-on-primary hover:bg-primary-hover ${className}`}
   >
     {children}
     <span className={`grid shrink-0 place-items-center rounded-full bg-ink text-white ${PRIMARY_SIZES[size].circle}`}>
@@ -47,7 +47,7 @@ interface SecondaryLinkProps {
 }
 
 export const SecondaryLink = ({ href, children, className = '', size = 'sm' }: SecondaryLinkProps) => (
-  <Link href={href} className={`${base} ${SECONDARY_SIZES[size]} bg-primary text-white hover:bg-primary-hover ${className}`}>
+  <Link href={href} className={`${base} ${SECONDARY_SIZES[size]} bg-primary text-on-primary hover:bg-primary-hover ${className}`}>
     {children}
   </Link>
 );

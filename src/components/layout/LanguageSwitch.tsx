@@ -27,7 +27,7 @@ export const LanguageSwitch = ({ locale, text, label }: { locale: Locale; text: 
         document.cookie = `${LOCALE_COOKIE}=${target}; path=/; max-age=${ONE_YEAR}; samesite=lax`;
         document.cookie = `${PAGE_LOCALE_COOKIE}=${encodeURIComponent(href)}; path=${href}; samesite=lax`;
       }}
-      className="inline-flex h-9 items-center rounded-full px-3 text-sm font-medium sm:h-10 sm:px-4 bg-primary text-white transition-colors duration-200 hover:bg-primary-hover"
+      className="inline-flex h-9 items-center rounded-full px-3 text-sm font-medium sm:h-10 sm:px-4 bg-primary text-on-primary transition-colors duration-200 hover:bg-primary-hover"
     >
       <RichText text={text} />
     </a>

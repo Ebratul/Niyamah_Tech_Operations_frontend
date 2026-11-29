@@ -45,13 +45,15 @@
   --fg: #f6f6f9;
   --muted: #a3a3b2;
   --line: rgb(255 255 255 / 0.1);
-  /* The brand colour, the purple of the Niyamah Tech Operations logo until an admin picks another under Brand. Accent is the same hue,
+  /* The brand colour, the green of the Niyamah Tech Operations logo until an admin picks another under Brand. Accent is the same hue,
      lightened for dark backgrounds or darkened for light ones so it stays readable as text. The admin's colour arrives as
-     these four values (lib/brandColors.ts); everything else, tints and glows included, is mixed from them. */
-  --primary: #8224e3;
-  --primary-hover: #6c1bc2;
-  --accent-dark: #b78cf5;
-  --accent-light: #6c1bc2;
+     these five values (lib/brandColors.ts); everything else, tints and glows included, is mixed from them. White text
+     does not read on this light green, so text on the brand colour (--on-primary) is the near-black ink. */
+  --primary: #3cb371;
+  --primary-hover: #32955e;
+  --accent-dark: #8ad1aa;
+  --accent-light: #28774b;
+  --on-primary: #050507;
   --accent: var(--accent-dark);
   --tint: color-mix(in srgb, var(--primary) 16%, transparent);
   --shadow: 0 24px 60px -24px rgb(0 0 0 / 0.8);
@@ -61,17 +63,18 @@
   --heading-leading: 1.14;
 }
 
+/* Light: the honeydew of the logo's background, with white cards and a soft green for raised surfaces */
 [data-theme='light'] {
   color-scheme: light;
-  --bg: #ffffff;
-  --surface: #f7f6fb;
-  --surface-2: #efedf8;
-  --fg: #0e0e14;
-  --muted: #5a5a6c;
-  --line: rgb(16 16 40 / 0.1);
+  --bg: #f0fff0;
+  --surface: #ffffff;
+  --surface-2: #e2f5e4;
+  --fg: #0f1f14;
+  --muted: #4f6356;
+  --line: rgb(20 60 35 / 0.12);
   --accent: var(--accent-light);
-  --tint: color-mix(in srgb, var(--primary) 8%, transparent);
-  --shadow: 0 24px 60px -28px rgb(50 30 110 / 0.28);
+  --tint: color-mix(in srgb, var(--primary) 10%, transparent);
+  --shadow: 0 24px 60px -28px rgb(20 80 45 / 0.25);
 }
 
 /* Bengali conjuncts break under negative tracking and need more vertical room than Latin. */
@@ -90,6 +93,7 @@
   --color-line: var(--line);
   --color-primary: var(--primary);
   --color-primary-hover: var(--primary-hover);
+  --color-on-primary: var(--on-primary);
   --color-accent: var(--accent);
   --color-tint: var(--tint);
   --color-ink: #050507;
@@ -219,12 +223,12 @@
   color-scheme: light;
   --bg: #ffffff;
   --surface: #ffffff;
-  --fg: #0e0e14;
-  --muted: #5a5a6c;
-  --line: rgb(16 16 40 / 0.1);
+  --fg: #0f1f14;
+  --muted: #4f6356;
+  --line: rgb(20 60 35 / 0.12);
   --accent: var(--accent-light);
-  --tint: color-mix(in srgb, var(--primary) 8%, transparent);
-  --shadow: 0 18px 40px -24px rgb(50 30 110 / 0.28);
+  --tint: color-mix(in srgb, var(--primary) 10%, transparent);
+  --shadow: 0 18px 40px -24px rgb(20 80 45 / 0.25);
   background: #ffffff;
   color: var(--fg);
 }
@@ -244,16 +248,16 @@
   color: var(--fg);
 }
 
-/* Hero: charcoal with a faint warm glow in two corners, measured from the client's reference. */
+/* Hero: charcoal with a faint green glow in two corners. */
 .hero-sky {
   background:
-    radial-gradient(42% 58% at 100% 0%, rgb(214 104 52 / 0.2), transparent 100%),
-    radial-gradient(34% 46% at 0% 100%, rgb(214 104 52 / 0.16), transparent 100%),
+    radial-gradient(42% 58% at 100% 0%, rgb(60 179 113 / 0.2), transparent 100%),
+    radial-gradient(34% 46% at 0% 100%, rgb(60 179 113 / 0.14), transparent 100%),
     #1e1e1e;
 }
 
 [data-theme='light'] .hero-sky {
-  background: linear-gradient(180deg, #fff3e9 0%, #fff8f2 55%, #fffefa 100%);
+  background: linear-gradient(180deg, #dff5e3 0%, #eafbea 55%, #f0fff0 100%);
 }
 
 /* Hero background chosen in the admin panel. A veil in the theme's colour keeps the heading clear: thicker in the
@@ -270,8 +274,8 @@
 
 [data-theme='light'] .hero-media::after {
   background:
-    linear-gradient(180deg, rgb(255 243 233 / 0.6) 0%, rgb(255 243 233 / 0) 22%, rgb(255 250 245 / 0) 70%, #fffefa 100%),
-    radial-gradient(60% 55% at 50% 50%, rgb(255 247 240 / 0.93), rgb(255 247 240 / 0.8) 100%);
+    linear-gradient(180deg, rgb(223 245 227 / 0.6) 0%, rgb(223 245 227 / 0) 22%, rgb(240 255 240 / 0) 70%, #f0fff0 100%),
+    radial-gradient(60% 55% at 50% 50%, rgb(240 255 240 / 0.93), rgb(240 255 240 / 0.8) 100%);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -290,7 +294,7 @@
   }
 }
 
-/* Featured Projects: a soft purple light above the cards and a faint grid that fades away from the centre. */
+/* Featured Projects: a soft green light above the cards and a faint grid that fades away from the centre. */
 .projects-band::before {
   content: '';
   position: absolute;
@@ -304,11 +308,11 @@
   pointer-events: none;
 }
 
-/* Closing panel: after the client's Revilo reference, two curved lines of purple light rise from the lower corners. */
+/* Closing panel: after the client's Revilo reference, two curved lines of green light rise from the lower corners. */
 .inquiry-panel {
   background:
     radial-gradient(55% 60% at 50% 0%, color-mix(in srgb, var(--primary) 22%, transparent), transparent 100%),
-    #0c0a12;
+    #09110c;
   box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.08);
 }
 
@@ -487,14 +491,14 @@ u .line-word {
   background:
     radial-gradient(60% 40% at 20% 8%, rgb(255 255 255 / 0.75), transparent 70%),
     radial-gradient(45% 30% at 80% 14%, rgb(255 255 255 / 0.6), transparent 70%),
-    linear-gradient(180deg, #e6eefb 0%, #f1eefa 48%, #fde8ef 100%);
+    linear-gradient(180deg, #e3f6e6 0%, #effcef 48%, #f0fff0 100%);
 }
 
 [data-theme='dark'] .problems-sky,
 :root:not([data-theme]) .problems-sky {
   background:
     radial-gradient(60% 40% at 20% 8%, color-mix(in srgb, var(--primary) 16%, transparent), transparent 70%),
-    linear-gradient(180deg, #11142a 0%, #17132a 50%, #2a1328 100%);
+    linear-gradient(180deg, #0c1a12 0%, #0f2117 50%, #12291c 100%);
 }
 
 /* Team page, following the live site's measurements. */
@@ -565,7 +569,7 @@ u .line-word {
   background:
     radial-gradient(55% 45% at 50% 0%, color-mix(in srgb, var(--primary) 18%, transparent), transparent 70%),
     radial-gradient(40% 35% at 100% 100%, color-mix(in srgb, var(--primary) 10%, transparent), transparent 70%),
-    linear-gradient(180deg, #08080e 0%, #0b0a14 55%, #0e0b18 100%);
+    linear-gradient(180deg, #060a08 0%, #08110c 55%, #0b1610 100%);
 }
 
 /* A panel with a hairline border that brightens toward one corner, and a soft glow behind it. */

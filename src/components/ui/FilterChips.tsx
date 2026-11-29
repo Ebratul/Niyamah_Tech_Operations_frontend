@@ -10,7 +10,7 @@ export interface FilterChip {
 
 const chipClass = (active: boolean) =>
   `inline-flex min-h-11 shrink-0 items-center whitespace-nowrap rounded-full border px-5 text-sm font-medium transition-colors duration-200 ${
-    active ? 'border-primary bg-primary text-white shadow-[0_10px_24px_-14px_var(--primary)]' : 'border-line hover:border-primary hover:text-primary dark:hover:text-accent'
+    active ? 'border-primary bg-primary text-on-primary shadow-[0_10px_24px_-14px_var(--primary)]' : 'border-line hover:border-primary hover:text-primary dark:hover:text-accent'
   }`;
 
 // The filter row on Portfolio and Case Studies. On phones it is one row that scrolls sideways from edge to edge,

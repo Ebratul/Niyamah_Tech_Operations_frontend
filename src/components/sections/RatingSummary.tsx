@@ -23,7 +23,7 @@ export const RatingSummary = ({ locale, t, a11y, testimonials }: RatingSummaryPr
         {avatars.map((item) => (
           <Image key={item.id} src={item.avatar!} alt="" width={36} height={36} sizes="36px" className="-ml-2 size-9 rounded-full border-2 border-white bg-white dark:border-bg object-cover first:ml-0" />
         ))}
-        <span className="-ml-2 grid size-9 place-items-center rounded-full border-2 border-white bg-primary dark:border-bg text-[0.625rem] font-semibold text-white"><RichText text={t.happyCount} /></span>
+        <span className="-ml-2 grid size-9 place-items-center rounded-full border-2 border-white bg-primary dark:border-bg text-[0.625rem] font-semibold text-on-primary"><RichText text={t.happyCount} /></span>
       </div>
       {t.ratings.map((rating) => (
         <p key={rating.label} className="flex items-center gap-2 text-sm">

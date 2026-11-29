@@ -18,8 +18,8 @@ export const Faqs = async ({ t, faqs, founder }: FaqsProps) => {
 
   return (
   <section aria-labelledby="faq-title" className="section-y relative isolate overflow-hidden bg-[#f6f6f6] dark:bg-surface">
-    <div aria-hidden className="absolute -right-24 top-10 -z-10 size-96 rounded-full bg-[#ffd9d0]/60 blur-3xl dark:bg-primary/10" />
-    <div aria-hidden className="absolute -left-24 top-1/4 -z-10 size-80 rounded-full bg-[#ffd9d0]/60 blur-3xl dark:bg-primary/10" />
+    <div aria-hidden className="absolute -right-24 top-10 -z-10 size-96 rounded-full bg-[#bfe8cc]/60 blur-3xl dark:bg-primary/10" />
+    <div aria-hidden className="absolute -left-24 top-1/4 -z-10 size-80 rounded-full bg-[#bfe8cc]/60 blur-3xl dark:bg-primary/10" />
 
     <div className="container-page grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-14">
       <LineReveal>
@@ -31,7 +31,7 @@ export const Faqs = async ({ t, faqs, founder }: FaqsProps) => {
           <LineText text={t.title} />
         </h2>
 
-        <div data-line-item className="mt-8 rounded-3xl bg-gradient-to-br from-bg via-bg to-[#fff0ec] p-6 dark:to-surface-2 shadow-soft sm:p-7">
+        <div data-line-item className="mt-8 rounded-3xl bg-gradient-to-br from-bg via-bg to-[#e2f5e4] p-6 dark:to-surface-2 shadow-soft sm:p-7">
           {founder && <Image src={founder.photo} alt="" width={64} height={64} sizes="64px" className="size-16 rounded-full object-cover object-top" />}
           <h3 className="mt-4 text-2xl font-medium"><RichText text={t.cardTitle} /></h3>
           <p className="mt-2 text-sm text-muted"><RichText text={t.cardText} /></p>
@@ -39,7 +39,7 @@ export const Faqs = async ({ t, faqs, founder }: FaqsProps) => {
             href={contact.whatsapp}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-6 flex min-h-12 items-center justify-center rounded-full bg-primary text-sm font-semibold text-white shadow-[0_12px_28px_-10px_var(--primary)] transition-colors duration-200 hover:bg-primary-hover"
+            className="mt-6 flex min-h-12 items-center justify-center rounded-full bg-primary text-sm font-semibold text-on-primary shadow-[0_12px_28px_-10px_var(--primary)] transition-colors duration-200 hover:bg-primary-hover"
           >
             <RichText text={t.cardCta} />
           </a>
@@ -48,7 +48,7 @@ export const Faqs = async ({ t, faqs, founder }: FaqsProps) => {
 
       <div className="reveal space-y-3">
         {faqs.map((faq, index) => (
-          <details key={faq.id} name="faq" open={index === 0} className="group rounded-2xl bg-gradient-to-r from-bg via-bg to-[#fff0ec] dark:to-surface-2 shadow-sm">
+          <details key={faq.id} name="faq" open={index === 0} className="group rounded-2xl bg-gradient-to-r from-bg via-bg to-[#e2f5e4] dark:to-surface-2 shadow-sm">
             <summary className="flex cursor-pointer list-none items-center justify-between gap-4 rounded-2xl p-5 font-medium">
               <RichText text={faq.question} />
               {/* Points right while closed and turns down to the answer when open */}

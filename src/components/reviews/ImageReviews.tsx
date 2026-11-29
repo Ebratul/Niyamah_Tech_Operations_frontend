@@ -19,7 +19,7 @@ interface ImageReviewsProps {
 }
 
 const iconButton =
-  'grid size-11 shrink-0 place-items-center rounded-full bg-primary text-white transition-colors duration-200 hover:bg-primary-hover disabled:opacity-40';
+  'grid size-11 shrink-0 place-items-center rounded-full bg-primary text-on-primary transition-colors duration-200 hover:bg-primary-hover disabled:opacity-40';
 
 // Screenshots of client messages. Each card shows the top of the message; pressing it opens the whole message in a
 // viewer that steps through all of them with the arrows, the arrow keys or a swipe.
@@ -81,7 +81,7 @@ export const ImageReviews = ({ items, t, a11y, locale }: ImageReviewsProps) => {
                 <Image src={item.image} alt="" fill sizes="(min-width: 1024px) 280px, (min-width: 768px) 30vw, 46vw" className="object-cover object-top" />
                 {/* The message carries on below the frame, so its foot fades out instead of ending on a cut line */}
                 <span aria-hidden className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/55 to-transparent" />
-                <span aria-hidden className="absolute bottom-3 right-3 grid size-9 place-items-center rounded-full bg-primary text-white transition-transform duration-300 group-hover/shot:scale-110 group-focus-visible/shot:scale-110">
+                <span aria-hidden className="absolute bottom-3 right-3 grid size-9 place-items-center rounded-full bg-primary text-on-primary transition-transform duration-300 group-hover/shot:scale-110 group-focus-visible/shot:scale-110">
                   <Maximize2 className="size-4" />
                 </span>
               </button>

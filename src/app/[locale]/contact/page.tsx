@@ -19,9 +19,9 @@ const delay = (ms: number) => ({ '--delay': `${ms}ms` }) as CSSProperties;
 
 // Same width as the rest of the site, so the cards line up with the header
 const wrap = 'container-page';
-const violetCard = 'bg-[radial-gradient(circle_at_85%_15%,rgb(255_255_255/0.14),transparent_30%),linear-gradient(145deg,var(--primary),color-mix(in_srgb,var(--primary-hover)_80%,black))] text-white';
+const brandCard = 'bg-[radial-gradient(circle_at_85%_15%,rgb(255_255_255/0.14),transparent_30%),linear-gradient(145deg,color-mix(in_srgb,var(--primary)_65%,black),color-mix(in_srgb,var(--primary-hover)_55%,black))] text-white';
 const lightCard = 'border border-line bg-white dark:bg-surface';
-const softShadow = 'shadow-[0_28px_85px_rgb(20_13_38/0.12)]';
+const softShadow = 'shadow-[0_28px_85px_rgb(13_38_22/0.12)]';
 
 export const generateMetadata = async ({ params }: PageProps): Promise<Metadata> => {
   const { locale } = await params;
@@ -38,7 +38,7 @@ export const generateMetadata = async ({ params }: PageProps): Promise<Metadata>
 
 const QuickFact = ({ Icon, label, children }: { Icon: LucideIcon; label: string; children: ReactNode }) => (
   <li className="flex items-center gap-4 p-5 lg:px-[30px] lg:py-[25px]">
-    <span className="grid h-[60px] w-[46px] shrink-0 place-items-center rounded-[14px] bg-primary text-white">
+    <span className="grid h-[60px] w-[46px] shrink-0 place-items-center rounded-[14px] bg-primary text-on-primary">
       <Icon aria-hidden className="size-5" />
     </span>
     <div className="min-w-0">
@@ -69,13 +69,13 @@ export default async function ContactPage({ params }: PageProps) {
 
   return (
     <PageShell locale={locale}>
-      <div className="bg-[#f8f7fa] dark:bg-bg">
+      <div className="bg-[#e8f8ea] dark:bg-bg">
         <section
           id="top"
           aria-label={plainText(t.crumb)}
           className="band-dark bg-[#0c0915]! bg-[radial-gradient(circle_at_15%_20%,color-mix(in_srgb,var(--primary)_24%,transparent),transparent_32%),radial-gradient(circle_at_86%_80%,color-mix(in_srgb,var(--primary)_14%,transparent),transparent_30%)]! px-5 pb-[185px] pt-16 text-center xl:pt-[79px]"
         >
-          <p style={delay(100)} className="hero-fade inline-block rounded-full bg-white/[0.08] px-3.5 py-2 text-xs font-medium leading-[22px] text-[#ddd6fe]"><RichText text={t.badge} /></p>
+          <p style={delay(100)} className="hero-fade inline-block rounded-full bg-white/[0.08] px-3.5 py-2 text-xs font-medium leading-[22px] text-[#c9efd6]"><RichText text={t.badge} /></p>
           <h1 className="mt-[27px] text-[clamp(2rem,7.5vw,4.25rem)] font-medium leading-[1.02] text-white [&:lang(bn)]:leading-[1.3] [&:lang(en)]:tracking-[-0.04em]">
             {t.titleLines.map((line, index) => (
               <span key={line} className="hero-line">
@@ -94,7 +94,7 @@ export default async function ContactPage({ params }: PageProps) {
         </section>
 
         <div className={`${wrap} relative -mt-[6.625rem] grid gap-5 md:grid-cols-2`}>
-          <article className={`reveal flex flex-col rounded-[28px] p-6 sm:p-[42px] lg:min-h-[401px] ${violetCard} ${softShadow}`}>
+          <article className={`reveal flex flex-col rounded-[28px] p-6 sm:p-[42px] lg:min-h-[401px] ${brandCard} ${softShadow}`}>
             <p className="self-start rounded-full bg-white/[0.13] px-3.5 py-2 text-xs font-medium"><RichText text={t.meeting.badge} /></p>
             <h2 className="mt-5 text-3xl font-medium leading-[1.08] xl:text-[2.5rem] [&:lang(en)]:tracking-[-0.04em]"><RichText text={t.meeting.title} /></h2>
             <p className="mt-4 flex-1 text-[15px] leading-[1.7] text-white/85"><RichText text={t.meeting.text} /></p>
@@ -129,7 +129,7 @@ export default async function ContactPage({ params }: PageProps) {
         </div>
 
         <section id={FORM_ID} aria-labelledby="contact-form-title" className={`${wrap} section-y grid scroll-mt-24 items-start gap-5 lg:grid-cols-[503fr_787fr]`}>
-          <div className={`reveal rounded-[26px] p-6 sm:p-[45px] ${violetCard}`}>
+          <div className={`reveal rounded-[26px] p-6 sm:p-[45px] ${brandCard}`}>
             <p className="inline-block rounded-full bg-white/[0.13] px-3.5 py-2 text-xs font-medium"><RichText text={t.formBadge} /></p>
             <h2 id="contact-form-title" className="mt-5 text-3xl font-medium leading-[1.08] xl:text-[2.875rem] [&:lang(en)]:tracking-[-0.04em]"><RichText text={t.formTitle} /></h2>
             <p className="mt-4 leading-[1.7] text-white/85"><RichText text={t.formText} /></p>

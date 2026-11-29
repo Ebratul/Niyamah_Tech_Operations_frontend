@@ -17,7 +17,7 @@ export default function NotFound() {
       <p className="mt-3 text-muted"><RichText text={error.notFoundText} /></p>
       <Link
         href={`/${safeLocale}`}
-        className="mx-auto mt-6 inline-flex min-h-12 items-center rounded-full bg-primary px-6 text-sm font-semibold text-white transition-colors duration-200 hover:bg-primary-hover"
+        className="mx-auto mt-6 inline-flex min-h-12 items-center rounded-full bg-primary px-6 text-sm font-semibold text-on-primary transition-colors duration-200 hover:bg-primary-hover"
       >
         <RichText text={error.backHome} />
       </Link>

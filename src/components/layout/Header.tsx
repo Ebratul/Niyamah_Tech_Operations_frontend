@@ -175,7 +175,7 @@ export const Header = ({ locale, nav, a11y, brand, links, button, contact, socia
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={plainText(open ? a11y.closeMenu : a11y.openMenu)}
-            className={`grid size-9 place-items-center rounded-full bg-primary text-white transition-colors duration-200 hover:bg-primary-hover sm:size-10 ${crowded ? '2xl:hidden' : 'xl:hidden'}`}
+            className={`grid size-9 place-items-center rounded-full bg-primary text-on-primary transition-colors duration-200 hover:bg-primary-hover sm:size-10 ${crowded ? '2xl:hidden' : 'xl:hidden'}`}
           >
             {open ? <X aria-hidden className="size-5" /> : <Menu aria-hidden className="size-5" />}
           </button>
@@ -215,7 +215,7 @@ export const Header = ({ locale, nav, a11y, brand, links, button, contact, socia
             type="button"
             onClick={() => setOpen(false)}
             aria-label={plainText(a11y.closeMenu)}
-            className="grid size-10 place-items-center rounded-full border border-line bg-fg/[0.04] text-fg transition-[background-color,border-color,rotate] duration-300 hover:rotate-90 hover:border-primary hover:bg-primary hover:text-white"
+            className="grid size-10 place-items-center rounded-full border border-line bg-fg/[0.04] text-fg transition-[background-color,border-color,rotate] duration-300 hover:rotate-90 hover:border-primary hover:bg-primary hover:text-on-primary"
           >
             <X aria-hidden className="size-5" />
           </button>
@@ -259,7 +259,7 @@ export const Header = ({ locale, nav, a11y, brand, links, button, contact, socia
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={SOCIAL_LABELS[network]}
-                      className="grid size-9 place-items-center rounded-full border border-line text-fg transition-colors duration-200 hover:border-primary hover:bg-primary hover:text-white"
+                      className="grid size-9 place-items-center rounded-full border border-line text-fg transition-colors duration-200 hover:border-primary hover:bg-primary hover:text-on-primary"
                     >
                       <SocialIcon network={network} />
                     </a>
@@ -271,7 +271,7 @@ export const Header = ({ locale, nav, a11y, brand, links, button, contact, socia
           <Link
             href={button.href}
             onClick={() => setOpen(false)}
-            className="group/cta mt-5 flex min-h-[3.25rem] w-full items-center justify-between gap-2 rounded-full bg-primary py-1.5 pl-6 pr-1.5 text-sm font-semibold text-white shadow-[0_14px_30px_-14px_var(--primary)] transition-colors duration-200 hover:bg-primary-hover"
+            className="group/cta mt-5 flex min-h-[3.25rem] w-full items-center justify-between gap-2 rounded-full bg-primary py-1.5 pl-6 pr-1.5 text-sm font-semibold text-on-primary shadow-[0_14px_30px_-14px_var(--primary)] transition-colors duration-200 hover:bg-primary-hover"
           >
             <RichText text={nav.cta} />
             <span aria-hidden className="grid size-10 place-items-center rounded-full bg-black text-white transition-transform duration-300 group-hover/cta:rotate-45">

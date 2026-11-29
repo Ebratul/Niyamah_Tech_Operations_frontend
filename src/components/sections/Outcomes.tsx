@@ -16,7 +16,7 @@ export const Outcomes = async ({ t }: { t: Dictionary['outcomes'] }) => {
   return (
   <section aria-labelledby="outcomes-title" className="section-b">
     <div className="container-page">
-      <div className="rounded-[2rem] bg-[#f7eee8] p-6 sm:p-10 lg:p-14 dark:bg-surface">
+      <div className="rounded-[2rem] bg-[#e2f5e4] p-6 sm:p-10 lg:p-14 dark:bg-surface">
         <div className="grid gap-10 md:grid-cols-2 lg:gap-14">
           <div className="flex flex-col justify-between gap-10">
             <LineReveal>
@@ -42,7 +42,7 @@ export const Outcomes = async ({ t }: { t: Dictionary['outcomes'] }) => {
         <ul className="reveal mt-10 grid gap-x-5 gap-y-4 border-t border-fg/15 pt-7 sm:grid-cols-2 lg:mt-14 lg:grid-cols-4">
           {t.items.map((item) => (
             <li key={item} className="flex items-center gap-2.5 text-sm font-medium">
-              <span className="grid size-6 shrink-0 place-items-center rounded-full bg-primary text-white">
+              <span className="grid size-6 shrink-0 place-items-center rounded-full bg-primary text-on-primary">
                 <Check aria-hidden className="size-3.5" strokeWidth={3} />
               </span>
               <RichText text={item} />

@@ -36,7 +36,7 @@ export const InquiryForm = ({ locale, t, options }: InquiryFormProps) => {
         <button
           type="button"
           onClick={reset}
-          className="mt-6 min-h-12 rounded-full px-6 text-sm font-semibold bg-primary text-white transition-colors duration-200 hover:bg-primary-hover"
+          className="mt-6 min-h-12 rounded-full px-6 text-sm font-semibold bg-primary text-on-primary transition-colors duration-200 hover:bg-primary-hover"
         >
           <RichText text={t.sendAnother} />
         </button>
@@ -101,7 +101,7 @@ export const InquiryForm = ({ locale, t, options }: InquiryFormProps) => {
         <button
           type="submit"
           disabled={status === 'submitting'}
-          className="flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-primary px-8 text-sm font-semibold text-white transition-colors duration-200 hover:bg-primary-hover disabled:opacity-70 sm:w-auto"
+          className="flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-primary px-8 text-sm font-semibold text-on-primary transition-colors duration-200 hover:bg-primary-hover disabled:opacity-70 sm:w-auto"
         >
           {status === 'submitting' && <Loader2 aria-hidden className="size-4 animate-spin" />}
           <RichText text={status === 'submitting' ? t.submitting : t.submit} />

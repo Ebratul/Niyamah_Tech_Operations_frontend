@@ -121,7 +121,7 @@ export default async function AdminDashboardPage() {
                       <p className="mt-0.5 truncate text-xs text-muted">{inquiry.message}</p>
                       <time dateTime={inquiry.createdAt} className="mt-0.5 block text-xs text-muted">{formatWhen(inquiry.createdAt)}</time>
                     </div>
-                    {inquiry.status === 'NEW' && <span className="shrink-0 rounded-full bg-primary px-2.5 py-0.5 text-[0.6875rem] font-semibold text-white">New</span>}
+                    {inquiry.status === 'NEW' && <span className="shrink-0 rounded-full bg-primary px-2.5 py-0.5 text-[0.6875rem] font-semibold text-on-primary">New</span>}
                   </Link>
                 </li>
               ))}

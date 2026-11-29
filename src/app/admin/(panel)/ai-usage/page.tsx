@@ -61,7 +61,7 @@ export default async function AiUsagePage({ searchParams }: PageProps) {
 
       <nav aria-label="Period" className="mb-5 flex gap-2">
         {RANGES.map((range) => (
-          <Link key={range} href={`/admin/ai-usage?days=${range}`} aria-current={range === days ? 'page' : undefined} className={`inline-flex min-h-9 items-center rounded-full border px-4 text-sm ${range === days ? 'border-primary bg-primary text-white' : 'border-line text-muted hover:text-white'}`}>
+          <Link key={range} href={`/admin/ai-usage?days=${range}`} aria-current={range === days ? 'page' : undefined} className={`inline-flex min-h-9 items-center rounded-full border px-4 text-sm ${range === days ? 'border-primary bg-primary text-on-primary' : 'border-line text-muted hover:text-white'}`}>
             Last {range} days
           </Link>
         ))}

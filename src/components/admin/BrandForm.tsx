@@ -64,7 +64,7 @@ export const BrandForm = ({ initial }: { initial: BrandSettings }) => {
     event.preventDefault();
     setErrors({});
     if (!HEX.test(hexText)) {
-      setErrors({ primaryColor: 'Use a colour like #8224E3' });
+      setErrors({ primaryColor: 'Use a colour like #3CB371' });
       setError('Please check the highlighted fields');
       return;
     }
@@ -124,7 +124,7 @@ export const BrandForm = ({ initial }: { initial: BrandSettings }) => {
           {colour !== DEFAULT_PRIMARY && (
             <button type="button" onClick={() => setColour(DEFAULT_PRIMARY)} className={quietButton}>
               <RotateCcw aria-hidden className="size-4" />
-              Original Purple
+              Original Green
             </button>
           )}
         </div>
@@ -142,7 +142,7 @@ export const BrandForm = ({ initial }: { initial: BrandSettings }) => {
         {buttonContrast < 4.5 && (
           <p role="status" className="mt-4 flex items-start gap-2 rounded-xl border border-amber-400/30 bg-amber-400/10 px-4 py-3 text-sm text-amber-200">
             <AlertTriangle aria-hidden className="mt-0.5 size-4 shrink-0" />
-            White text on this colour is hard to read (contrast {buttonContrast.toFixed(1)}, at least 4.5 is needed). A darker shade works better for buttons.
+            White text on this colour is hard to read (contrast {buttonContrast.toFixed(1)}, at least 4.5 is needed), so buttons in this colour use dark text instead.
           </p>
         )}
         <div className="mt-6">

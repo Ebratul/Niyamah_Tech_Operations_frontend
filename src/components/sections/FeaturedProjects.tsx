@@ -21,7 +21,7 @@ export const FeaturedProjects = ({ locale, t, a11y, projects }: FeaturedProjects
         <SectionHeading id="projects-title" title={t.title} subtitle={t.subtitle} />
       </div>
 
-      {/* A soft purple light above the cards and a faint grid that fades out, on the navy of the client's reference */}
+      {/* A soft green light above the cards and a faint grid that fades out, on a deep green-black */}
       <div className="projects-band band-dark section-y relative isolate mt-12 overflow-hidden bg-[#131620]!">
         <div className="container-page">
           <ProjectCarousel locale={locale} projects={featured} viewLabel={t.viewProject} exploreLabel={t.explore} a11y={a11y} />

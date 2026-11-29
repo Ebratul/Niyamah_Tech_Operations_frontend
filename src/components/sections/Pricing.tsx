@@ -59,7 +59,7 @@ const Plan = ({ plan, t, locale, taka }: { plan: PricingPlan; t: Dictionary['pri
 
     <ServiceLink
       slug={plan.slug}
-      className="plan-btn group mt-7 flex min-h-12 items-center justify-center rounded-full bg-primary px-5 text-[0.9375rem] font-medium text-white hover:bg-primary-hover hover:shadow-[0_12px_24px_-10px_var(--primary)] focus-visible:bg-primary-hover"
+      className="plan-btn group mt-7 flex min-h-12 items-center justify-center rounded-full bg-primary px-5 text-[0.9375rem] font-medium text-on-primary hover:bg-primary-hover hover:shadow-[0_12px_24px_-10px_var(--primary)] focus-visible:bg-primary-hover"
     >
       <RichText text={plan.buttonLabel ?? t.cta} />
       <ButtonArrow />
@@ -68,7 +68,7 @@ const Plan = ({ plan, t, locale, taka }: { plan: PricingPlan; t: Dictionary['pri
     <ul className="mt-8 flex-1 space-y-3.5 border-t border-[#ececec] pt-7">
       {plan.features.map((feature) => (
         <li key={feature} className="flex items-start gap-3 text-[0.9375rem] leading-snug text-[#3d3d3d]">
-          <span aria-hidden className={`mt-px grid size-5 shrink-0 place-items-center rounded-full ${plan.isFeatured ? 'bg-primary text-white' : 'bg-tint text-accent'}`}>
+          <span aria-hidden className={`mt-px grid size-5 shrink-0 place-items-center rounded-full ${plan.isFeatured ? 'bg-primary text-on-primary' : 'bg-tint text-accent'}`}>
             <Check className="size-3" strokeWidth={3} />
           </span>
           <RichText text={feature} />

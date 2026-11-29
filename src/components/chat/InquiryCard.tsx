@@ -84,7 +84,7 @@ export const InquiryCard = ({ proposal, locale, t, rules, onDone }: { proposal: 
       {field('message', t.inquiryMessage)}
       {error && <p role="alert" className="text-xs text-red-600 dark:text-red-400"><RichText text={error} /></p>}
       <div className="flex flex-wrap gap-2 pt-1">
-        <button type="submit" disabled={status === 'sending'} className="inline-flex min-h-10 items-center rounded-full bg-primary px-4 text-sm font-semibold text-white transition-colors duration-200 hover:bg-primary-hover disabled:opacity-60">
+        <button type="submit" disabled={status === 'sending'} className="inline-flex min-h-10 items-center rounded-full bg-primary px-4 text-sm font-semibold text-on-primary transition-colors duration-200 hover:bg-primary-hover disabled:opacity-60">
           <RichText text={status === 'sending' ? t.inquirySending : t.inquirySend} />
         </button>
         <button type="button" onClick={() => onDone('dismissed')} className="inline-flex min-h-10 items-center rounded-full border border-line px-4 text-sm transition-colors duration-200 hover:border-primary">

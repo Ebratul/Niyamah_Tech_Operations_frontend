@@ -61,7 +61,7 @@ const WORDS: Record<string, number> = { short: 700, medium: 1200, long: 2000 };
 const Card = ({ title, step, children }: { title: string; step: number; children: ReactNode }) => (
   <section className={`${cardClass} ${cardPadding}`}>
     <h2 className="flex items-center gap-3 text-base font-semibold">
-      <span className="grid size-7 place-items-center rounded-full bg-primary text-xs font-semibold text-white">{step}</span>
+      <span className="grid size-7 place-items-center rounded-full bg-primary text-xs font-semibold text-on-primary">{step}</span>
       {title}
     </h2>
     <div className="mt-6">{children}</div>

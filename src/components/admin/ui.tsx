@@ -8,7 +8,7 @@ export const cardClass = 'rounded-2xl border border-line bg-surface';
 export const cardPadding = 'p-6 sm:p-7';
 export const hoverCardClass = `${cardClass} transition-[border-color,background-color,transform] duration-200 hover:-translate-y-0.5 hover:border-accent/50 hover:bg-surface-2 motion-reduce:hover:translate-y-0`;
 export const primaryButton =
-  'inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-primary px-5 text-sm font-semibold text-white shadow-[0_10px_24px_-12px_var(--primary)] transition-[background-color,box-shadow] duration-200 hover:bg-primary-hover hover:shadow-[0_14px_28px_-12px_var(--primary)] disabled:opacity-60';
+  'inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-primary px-5 text-sm font-semibold text-on-primary shadow-[0_10px_24px_-12px_var(--primary)] transition-[background-color,box-shadow] duration-200 hover:bg-primary-hover hover:shadow-[0_14px_28px_-12px_var(--primary)] disabled:opacity-60';
 export const quietButton =
   'inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-line px-5 text-sm font-medium text-fg transition-[border-color,color,background-color] duration-200 hover:border-accent/60 hover:bg-tint hover:text-white';
 

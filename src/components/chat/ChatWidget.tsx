@@ -92,7 +92,7 @@ export const ChatWidget = ({ locale, t, inquiryErrors, config, endpoint, storage
         aria-label={plainText(open ? t.close : t.open)}
         className={`fixed right-5 z-40 grid size-14 place-items-center rounded-full border border-white/10 bg-ink/90 shadow-soft transition-transform duration-200 hover:scale-105 ${bottom}`}
       >
-        <span className="grid size-10 place-items-center rounded-full bg-primary text-white">{open ? <X aria-hidden className="size-5" /> : <MessageCircle aria-hidden className="size-5" />}</span>
+        <span className="grid size-10 place-items-center rounded-full bg-primary text-on-primary">{open ? <X aria-hidden className="size-5" /> : <MessageCircle aria-hidden className="size-5" />}</span>
       </button>
 
       {open && (
@@ -130,7 +130,7 @@ export const ChatWidget = ({ locale, t, inquiryErrors, config, endpoint, storage
             )}
             {messages.map((message, index) =>
               message.role === 'user' ? (
-                <div key={index} className="ml-auto w-fit max-w-[85%] whitespace-pre-wrap break-words rounded-2xl rounded-tr-md bg-primary px-3.5 py-2.5 text-white">
+                <div key={index} className="ml-auto w-fit max-w-[85%] whitespace-pre-wrap break-words rounded-2xl rounded-tr-md bg-primary px-3.5 py-2.5 text-on-primary">
                   {message.content}
                 </div>
               ) : (
@@ -168,7 +168,7 @@ export const ChatWidget = ({ locale, t, inquiryErrors, config, endpoint, storage
                 placeholder={plainText(t.placeholder)}
                 className="max-h-28 min-h-11 flex-1 resize-none rounded-2xl border border-line bg-bg px-3.5 py-2.5 text-sm outline-none transition-colors duration-200 placeholder:text-muted focus:border-primary"
               />
-              <button type="submit" disabled={busy || !draft.trim()} aria-label={plainText(t.send)} className="grid size-11 shrink-0 place-items-center rounded-full bg-primary text-white transition-colors duration-200 hover:bg-primary-hover disabled:opacity-50">
+              <button type="submit" disabled={busy || !draft.trim()} aria-label={plainText(t.send)} className="grid size-11 shrink-0 place-items-center rounded-full bg-primary text-on-primary transition-colors duration-200 hover:bg-primary-hover disabled:opacity-50">
                 <SendHorizontal aria-hidden className="size-4.5" />
               </button>
             </div>

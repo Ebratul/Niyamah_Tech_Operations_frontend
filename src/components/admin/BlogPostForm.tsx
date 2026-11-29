@@ -563,7 +563,7 @@ export const BlogPostForm = ({ row }: { row?: Row }) => {
                     role="radio"
                     aria-checked={active}
                     onClick={() => set('status', option.value)}
-                    className={`rounded-lg px-3 py-2 text-left transition-[background-color,color,box-shadow] duration-200 ${active ? 'bg-primary text-white shadow-[0_8px_20px_-10px_var(--primary)]' : 'text-muted hover:bg-white/[0.04] hover:text-fg'}`}
+                    className={`rounded-lg px-3 py-2 text-left transition-[background-color,color,box-shadow] duration-200 ${active ? 'bg-primary text-on-primary shadow-[0_8px_20px_-10px_var(--primary)]' : 'text-muted hover:bg-white/[0.04] hover:text-fg'}`}
                   >
                     <span className="block text-sm font-semibold">{option.label}</span>
                     <span className={`block text-[0.68rem] ${active ? 'text-white/90' : 'text-muted'}`}>{option.description}</span>

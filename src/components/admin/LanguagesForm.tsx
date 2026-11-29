@@ -40,7 +40,7 @@ const describe = ({ button, locale }: PageLanguageSetting) => {
 
 const pill = (active: boolean) =>
   `inline-flex min-h-9 items-center rounded-full border px-4 text-xs font-medium transition-colors duration-200 ${
-    active ? 'border-primary bg-primary text-white' : 'border-line hover:border-accent hover:text-accent'
+    active ? 'border-primary bg-primary text-on-primary' : 'border-line hover:border-accent hover:text-accent'
   }`;
 
 // For each page: whether the header shows the Bangla / English button, and its language. With the button, the language
@@ -190,7 +190,7 @@ export const LanguagesForm = ({ saved, customPages }: LanguagesFormProps) => {
                         disabled={unavailable}
                         title={unavailable ? 'Auto needs the language button' : undefined}
                         onClick={() => setChoice(choice.value, [row.key])}
-                        className={`min-h-8 rounded-full px-3.5 text-xs font-medium transition-colors duration-200 disabled:cursor-not-allowed disabled:opacity-35 ${selected ? 'bg-primary text-white' : 'text-muted enabled:hover:text-fg'}`}
+                        className={`min-h-8 rounded-full px-3.5 text-xs font-medium transition-colors duration-200 disabled:cursor-not-allowed disabled:opacity-35 ${selected ? 'bg-primary text-on-primary' : 'text-muted enabled:hover:text-fg'}`}
                       >
                         {choice.label}
                       </button>

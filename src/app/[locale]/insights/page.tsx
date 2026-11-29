@@ -45,7 +45,7 @@ export default async function BlogPage({ params, searchParams }: PageProps) {
   const posts = matching;
 
   const chip = (active: boolean) =>
-    `inline-flex min-h-9 items-center rounded-full border px-4 text-sm transition-colors duration-200 ${active ? 'border-primary bg-primary text-white' : 'border-line hover:border-primary hover:text-primary dark:hover:text-accent'}`;
+    `inline-flex min-h-9 items-center rounded-full border px-4 text-sm transition-colors duration-200 ${active ? 'border-primary bg-primary text-on-primary' : 'border-line hover:border-primary hover:text-primary dark:hover:text-accent'}`;
 
   return (
     <PageShell locale={locale}>

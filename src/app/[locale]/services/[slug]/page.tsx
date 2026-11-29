@@ -132,7 +132,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
             <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black via-black/85 to-transparent p-5 pt-16">
               <p translate="no" className="text-lg font-semibold">Niyamah Tech Operations</p>
               <p className="text-sm"><RichText text={t.tagline} /></p>
-              <a href={`tel:${contact.phoneBd}`} dir="ltr" className="mt-3 inline-flex min-h-11 items-center gap-2 rounded-full bg-primary px-4 text-sm font-semibold text-white transition-colors duration-200 hover:bg-primary-hover">
+              <a href={`tel:${contact.phoneBd}`} dir="ltr" className="mt-3 inline-flex min-h-11 items-center gap-2 rounded-full bg-primary px-4 text-sm font-semibold text-on-primary transition-colors duration-200 hover:bg-primary-hover">
                 <Phone aria-hidden className="size-4" />
                 <RichText text={contact.phoneBdLabel} />
               </a>

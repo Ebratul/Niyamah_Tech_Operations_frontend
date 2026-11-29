@@ -16,7 +16,7 @@ export const CardCover = ({ src, href, priority = false, wide = false, children 
           <Image src={src} alt="" fill priority={priority} sizes={COVER_SIZES} className="object-contain transition-transform duration-500 group-hover:scale-[1.03] motion-reduce:group-hover:scale-100" />
         </>
       ) : (
-        <div className="size-full bg-[radial-gradient(80%_120%_at_20%_0%,color-mix(in_srgb,var(--primary)_55%,transparent),transparent),linear-gradient(135deg,#1a1d2b,#0d0f18)]" />
+        <div className="size-full bg-[radial-gradient(80%_120%_at_20%_0%,color-mix(in_srgb,var(--primary)_55%,transparent),transparent),linear-gradient(135deg,#15211a,#0b140f)]" />
       )}
     </Link>
     {children}

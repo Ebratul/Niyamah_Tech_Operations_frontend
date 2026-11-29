@@ -325,7 +325,7 @@ export const AdminSearch = ({ isAdmin }: { isAdmin: boolean }) => {
                           {item.image ? (
                             <img src={item.image} alt="" loading="lazy" className="size-9 shrink-0 rounded-lg bg-surface-2 object-cover" />
                           ) : (
-                            <span className={`grid size-9 shrink-0 place-items-center rounded-lg ${selected ? 'bg-primary text-white' : 'bg-tint text-accent'}`}>
+                            <span className={`grid size-9 shrink-0 place-items-center rounded-lg ${selected ? 'bg-primary text-on-primary' : 'bg-tint text-accent'}`}>
                               <item.Icon aria-hidden className="size-4" />
                             </span>
                           )}

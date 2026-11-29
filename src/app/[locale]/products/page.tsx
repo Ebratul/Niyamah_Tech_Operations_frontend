@@ -117,7 +117,7 @@ export default async function ProductsPage({ params, searchParams }: PageProps) 
               ))}
             </select>
           </div>
-          <button type="submit" className="min-h-11 rounded-lg bg-primary px-5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-primary-hover sm:col-span-2 lg:col-span-1">
+          <button type="submit" className="min-h-11 rounded-lg bg-primary px-5 text-sm font-semibold text-on-primary transition-colors duration-200 hover:bg-primary-hover sm:col-span-2 lg:col-span-1">
             <RichText text={t.apply} />
           </button>
         </Form>
@@ -135,7 +135,7 @@ export default async function ProductsPage({ params, searchParams }: PageProps) 
             <div className="rounded-2xl border border-dashed border-line px-6 py-14 text-center">
               <h3 className="font-medium"><RichText text={t.emptyTitle} /></h3>
               <p className="mt-2 text-sm text-muted"><RichText text={t.emptyText} /></p>
-              <Link href={basePath} className="mt-5 inline-flex min-h-10 items-center rounded-lg bg-primary px-4 text-sm font-semibold text-white transition-colors duration-200 hover:bg-primary-hover">
+              <Link href={basePath} className="mt-5 inline-flex min-h-10 items-center rounded-lg bg-primary px-4 text-sm font-semibold text-on-primary transition-colors duration-200 hover:bg-primary-hover">
                 <RichText text={t.viewAll} />
               </Link>
             </div>

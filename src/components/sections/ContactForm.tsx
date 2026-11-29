@@ -27,7 +27,7 @@ export const ContactForm = ({ locale, t, inquiry }: ContactFormProps) => {
         <CheckCircle2 aria-hidden className="mx-auto size-12 text-accent" />
         <h3 className="mt-4 text-2xl font-semibold"><RichText text={inquiry.successTitle} /></h3>
         <p className="mt-2 text-muted"><RichText text={inquiry.successText} /></p>
-        <button type="button" onClick={reset} className="mt-6 min-h-12 rounded-xl px-6 text-sm font-semibold bg-primary text-white transition-colors duration-200 hover:bg-primary-hover">
+        <button type="button" onClick={reset} className="mt-6 min-h-12 rounded-xl px-6 text-sm font-semibold bg-primary text-on-primary transition-colors duration-200 hover:bg-primary-hover">
           <RichText text={inquiry.sendAnother} />
         </button>
       </div>
@@ -93,7 +93,7 @@ export const ContactForm = ({ locale, t, inquiry }: ContactFormProps) => {
         <button
           type="submit"
           disabled={status === 'submitting'}
-          className="inline-flex min-h-14 items-center justify-center gap-3 rounded-xl bg-primary px-5 text-sm font-bold text-white transition-colors duration-200 hover:bg-primary-hover disabled:opacity-70"
+          className="inline-flex min-h-14 items-center justify-center gap-3 rounded-xl bg-primary px-5 text-sm font-bold text-on-primary transition-colors duration-200 hover:bg-primary-hover disabled:opacity-70"
         >
           <RichText text={status === 'submitting' ? inquiry.submitting : t.submit} />
           {status === 'submitting' ? <Loader2 aria-hidden className="size-4 animate-spin" /> : <ArrowRight aria-hidden className="size-4" />}

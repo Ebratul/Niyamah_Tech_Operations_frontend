@@ -66,7 +66,7 @@ export default async function ReviewsPage({ params }: PageProps) {
 
           {messages.length > 0 && (
             // Lavender like the homepage reviews, so the messages read as their own band after the videos
-            <section aria-labelledby="message-reviews-title" className="section-y bg-[#f7f7fe] dark:bg-surface">
+            <section aria-labelledby="message-reviews-title" className="section-y bg-[#e8f8ea] dark:bg-surface">
               <div className="container-page">
                 <SectionHeading id="message-reviews-title" eyebrow={t.imageEyebrow} title={t.imageTitle} subtitle={t.imageSubtitle} />
                 <div className="mt-12">

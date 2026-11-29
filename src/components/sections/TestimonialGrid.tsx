@@ -56,7 +56,7 @@ export const TestimonialGrid = ({ testimonials, t, a11y }: TestimonialGridProps)
                 <span className="sr-only"><RichText text={item.kind === 'VIDEO' ? a11y.playVideo : a11y.viewResult} /> </span>
                 <Image src={item.image} alt="" fill sizes="(min-width: 1024px) 280px, (min-width: 640px) 42vw, 76vw" className="object-cover object-top" />
                 {item.kind === 'VIDEO' ? (
-                  <span className="absolute left-1/2 top-1/2 grid size-16 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-black/45 text-white transition-colors lg:bg-white/20 lg:backdrop-blur-md duration-200 group-hover:bg-primary">
+                  <span className="absolute left-1/2 top-1/2 grid size-16 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-black/45 text-white transition-colors lg:bg-white/20 lg:backdrop-blur-md duration-200 group-hover:bg-primary group-hover:text-on-primary">
                     <Play aria-hidden className="ml-0.5 size-6 fill-current" />
                   </span>
                 ) : (
@@ -78,7 +78,7 @@ export const TestimonialGrid = ({ testimonials, t, a11y }: TestimonialGridProps)
         {resultItem && (
           <div className="relative overflow-y-auto overscroll-contain" style={{ maxHeight: 'calc(92svh / var(--page-zoom))' }}>
             <form method="dialog" className="sticky top-0 z-10 flex h-0 justify-end">
-              <button type="submit" aria-label={plainText(a11y.close)} className="m-3 grid size-10 place-items-center rounded-full bg-primary text-white transition-colors duration-200 hover:bg-primary">
+              <button type="submit" aria-label={plainText(a11y.close)} className="m-3 grid size-10 place-items-center rounded-full bg-primary text-on-primary transition-colors duration-200 hover:bg-primary">
                 <X aria-hidden className="size-5" />
               </button>
             </form>

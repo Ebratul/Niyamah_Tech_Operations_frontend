@@ -23,7 +23,7 @@ interface FooterProps {
   pages: CustomPage[];
 }
 
-// Bright in both themes. Under the pointer: pure white in dark mode, the full brand purple in light mode.
+// Bright in both themes. Under the pointer: pure white in dark mode, the full brand green in light mode.
 const textClass = 'text-fg/85 dark:text-white/85';
 const linkHover = 'hover:text-primary dark:hover:text-white';
 const linkClass = `inline-flex min-h-6 min-w-6 items-center text-sm ${textClass} transition-colors duration-200 ${linkHover}`;
@@ -55,7 +55,7 @@ export const Footer = ({ locale, t, nav, label, contact, brand, navigation, page
   ].filter((item) => item.value);
 
   return (
-    <footer className="site-footer border-t border-line bg-[#faf2e6] dark:bg-surface">
+    <footer className="site-footer border-t border-line bg-[#e8f8ea] dark:bg-surface">
       <div className="container-page">
         {/* Phones: the about text across the top, Quick Links and Company side by side, then Services across. Desktop: four columns. */}
         <div className="grid grid-cols-2 gap-x-6 gap-y-10 pt-14 pb-10 lg:grid-cols-[1.5fr_0.8fr_0.85fr_1.1fr] lg:gap-x-10 xl:gap-x-12">
@@ -70,7 +70,7 @@ export const Footer = ({ locale, t, nav, label, contact, brand, navigation, page
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={plainText(SOCIAL_LABELS[network])}
-                    className="grid size-10 place-items-center rounded-full border border-line text-fg transition-colors duration-200 hover:border-primary hover:bg-primary hover:text-white"
+                    className="grid size-10 place-items-center rounded-full border border-line text-fg transition-colors duration-200 hover:border-primary hover:bg-primary hover:text-on-primary"
                   >
                     <SocialIcon network={network} />
                   </a>

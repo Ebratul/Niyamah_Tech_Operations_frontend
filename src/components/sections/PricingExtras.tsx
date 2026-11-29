@@ -35,7 +35,7 @@ export const PricingExtras = ({ locale, t, included, steps, extras, plans }: Pri
           <ul className="flex flex-col gap-2.5 sm:contents">
             {included.map((item) => (
               <li key={item} className="inline-flex items-center gap-1.5 whitespace-nowrap text-white/75">
-                <span aria-hidden className="grid size-4 shrink-0 place-items-center rounded-full bg-primary text-white">
+                <span aria-hidden className="grid size-4 shrink-0 place-items-center rounded-full bg-primary text-on-primary">
                   <Check className="size-2.5" strokeWidth={3.5} />
                 </span>
                 <RichText text={item} />
@@ -59,7 +59,7 @@ export const PricingExtras = ({ locale, t, included, steps, extras, plans }: Pri
             return (
               <li key={`${index}-${step.title}`} className="pricing-step group relative flex flex-col rounded-2xl p-5">
                 <div className="flex items-center justify-between">
-                  <span aria-hidden className="grid size-10 place-items-center rounded-xl bg-primary/15 text-accent ring-1 ring-inset ring-white/10 transition-colors duration-300 group-hover:bg-primary group-hover:text-white">
+                  <span aria-hidden className="grid size-10 place-items-center rounded-xl bg-primary/15 text-accent ring-1 ring-inset ring-white/10 transition-colors duration-300 group-hover:bg-primary group-hover:text-on-primary">
                     <Icon className="size-5" />
                   </span>
                   <span className="text-xs font-medium tabular-nums text-white/45">

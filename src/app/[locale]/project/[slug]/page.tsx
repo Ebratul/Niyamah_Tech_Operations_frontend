@@ -76,7 +76,7 @@ export default async function ProjectPage({ params }: PageProps) {
               {info.map(({ label, value, Icon }) => (
                 <div key={label} className="relative flex min-h-10 flex-col justify-center pl-[3.25rem]">
                   <dt className="text-xs text-muted">
-                    <span className="absolute left-0 top-0 grid size-10 place-items-center rounded-full bg-primary text-white">
+                    <span className="absolute left-0 top-0 grid size-10 place-items-center rounded-full bg-primary text-on-primary">
                       <Icon aria-hidden className="size-4" />
                     </span>
                     <RichText text={label} />

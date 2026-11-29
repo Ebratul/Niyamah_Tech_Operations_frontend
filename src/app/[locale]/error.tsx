@@ -16,7 +16,7 @@ export default function ErrorPage({ reset }: { reset: () => void }) {
       <button
         type="button"
         onClick={reset}
-        className="mx-auto mt-6 min-h-12 rounded-full bg-primary px-6 text-sm font-semibold text-white transition-colors duration-200 hover:bg-primary-hover"
+        className="mx-auto mt-6 min-h-12 rounded-full bg-primary px-6 text-sm font-semibold text-on-primary transition-colors duration-200 hover:bg-primary-hover"
       >
         <RichText text={error.retry} />
       </button>
